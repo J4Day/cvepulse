@@ -1,7 +1,330 @@
 {
-  "generated": "2026-12-04T06:55:40.429629+00:00",
+  "generated": "2026-12-04T15:33:51.676969+00:00",
   "count": 250,
   "items": [
+    {
+      "id": "cdf0ac34c21250db",
+      "kind": "cve",
+      "cve": "CVE-2026-144971",
+      "title": "CVE-2026-144971",
+      "summary": "compressing before 2.1.4 contains a symlink containment bypass in makeUncompressFn in lib/utils.js that lets attackers plant symlinks pointing outside the extraction root. Attackers can supply a crafted tar, tgz or zip archive with a direct…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144971",
+      "published": "2026-12-04T15:17:37.697000+00:00"
+    },
+    {
+      "id": "a3edc9c5ca8d8c56",
+      "kind": "cve",
+      "cve": "CVE-2026-144969",
+      "title": "CVE-2026-144969",
+      "summary": "ZITADEL 4.0.0 before 4.20.8 contains an account takeover vulnerability in Login V2 that allows unauthenticated attackers to hijack external IdP sign-ins by spoofing public host headers. Attackers send victims an IdP authorization link built…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144969",
+      "published": "2026-12-04T15:17:37.280000+00:00"
+    },
+    {
+      "id": "e94962ed9cd29baf",
+      "kind": "cve",
+      "cve": "CVE-2026-144965",
+      "title": "CVE-2026-144965",
+      "summary": "Docutils before 0.23.1 contains a local file disclosure vulnerability in the HTML and ODT writers that embed image directive files despite file_insertion_enabled being disabled. Attackers supplying reStructuredText can reference arbitrary l…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144965",
+      "published": "2026-12-04T15:17:36.407000+00:00"
+    },
+    {
+      "id": "f89b7d663e7aad1b",
+      "kind": "cve",
+      "cve": "CVE-2026-144962",
+      "title": "CVE-2026-144962",
+      "summary": "Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config/validation.go that allows authenticated users with configuration write access to smuggle blocked directives by placing them after a token containing '#…",
+      "severity": "HIGH",
+      "score": 7.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144962",
+      "published": "2026-12-04T15:17:35.737000+00:00"
+    },
+    {
+      "id": "d4c0223dca696e26",
+      "kind": "cve",
+      "cve": "CVE-2026-144956",
+      "title": "CVE-2026-144956",
+      "summary": "Hoverfly before 1.12.17 contains an improper certificate validation vulnerability in GetHttpClient in core/http.go that disables upstream TLS verification when -client-authentication-ca-cert is unset. Network attackers intercepting traffic…",
+      "severity": "HIGH",
+      "score": 7.4,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144956",
+      "published": "2026-12-04T15:17:34.573000+00:00"
+    },
+    {
+      "id": "a254d7d0794a9b73",
+      "kind": "cve",
+      "cve": "CVE-2026-144745",
+      "title": "CVE-2026-144745",
+      "summary": "A vulnerability was determined in OpenBMB Internet of Agents up to 9d78e88e47160eb42ee1ee8538c05e1c2c47877a. Affected by this vulnerability is the function launch_goal of the file im_client/main.py of the component Client API. Executing a m…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144745",
+      "published": "2026-12-04T15:17:32.670000+00:00"
+    },
+    {
+      "id": "d69804095215c076",
+      "kind": "cve",
+      "cve": "CVE-2026-144743",
+      "title": "CVE-2026-144743",
+      "summary": "A vulnerability has been found in D-Link DIR-878 1.20B05. This impacts the function GetCAPTCHAsetting of the file /bin/prog.cgi of the component HNAP Handler. Such manipulation of the argument uid leads to null pointer dereference. The atta…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144743",
+      "published": "2026-12-04T15:17:32.127000+00:00"
+    },
+    {
+      "id": "1ff40d33aee80c01",
+      "kind": "cve",
+      "cve": "CVE-2026-144944",
+      "title": "CVE-2026-144944",
+      "summary": "Dolibarr ERP CRM versions 22.0.0 through 24.0.3 contain a broken object-level authorization vulnerability in the EventAttendees REST API that allows authenticated users with generic project permissions, but without access to all projects, t…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144944",
+      "published": "2026-12-04T14:18:12.287000+00:00"
+    },
+    {
+      "id": "cdcb3dfaba39e950",
+      "kind": "cve",
+      "cve": "CVE-2026-139828",
+      "title": "CVE-2026-139828",
+      "summary": "Improper neutralization of special elements used in an LDAP query ('LDAP injection') vulnerability in TÜBİTAK BİLGEM Yazılım Teknolojileri Araştırma Enstitüsü Liderahenk allows LDAP Injection. This issue affects Liderahenk: before 3.5.7.",
+      "severity": "HIGH",
+      "score": 8.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139828",
+      "published": "2026-12-04T14:18:09.983000+00:00"
+    },
+    {
+      "id": "f82e971c68a31f06",
+      "kind": "cve",
+      "cve": "CVE-2026-139866",
+      "title": "CVE-2026-139866",
+      "summary": "Authorization bypass through User-Controlled key vulnerability in TÜBİTAK BİLGEM Yazılım Teknolojileri Araştırma Enstitüsü Liderahenk allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Liderahenk: be…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139866",
+      "published": "2026-12-04T13:17:14.343000+00:00"
+    },
+    {
+      "id": "0a3ab7d45f4d12f0",
+      "kind": "cve",
+      "cve": "CVE-2026-130609",
+      "title": "CVE-2026-130609",
+      "summary": "Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS). This issue affects DİA ERP: before e300928f495bdcd09298d641f008d713584a024a.",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130609",
+      "published": "2026-12-04T12:18:32.770000+00:00"
+    },
+    {
+      "id": "044b7871dfe51c62",
+      "kind": "cve",
+      "cve": "CVE-2026-119614",
+      "title": "CVE-2026-119614",
+      "summary": "A flaw was found in CRIU. This vulnerability allows an attacker to break container isolation by supplying a malicious container image. During checkpoint and restore, CRIU stores external mount mappings as a single unescaped mnt[KEY]:VAL str…",
+      "severity": "HIGH",
+      "score": 7.9,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119614",
+      "published": "2026-12-04T12:18:32.100000+00:00"
+    },
+    {
+      "id": "ee7a726909462928",
+      "kind": "research",
+      "cve": null,
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "published": "2026-12-04T12:02:04+00:00"
+    },
+    {
+      "id": "6b07480ef2f13f43",
+      "kind": "research",
+      "cve": null,
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "published": "2026-12-04T11:36:14+00:00"
+    },
+    {
+      "id": "2bfe74fb19d503b2",
+      "kind": "research",
+      "cve": null,
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling t…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "published": "2026-12-04T11:01:47+00:00"
+    },
+    {
+      "id": "2ce1bfce29ede572",
+      "kind": "research",
+      "cve": null,
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Goog…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published": "2026-12-04T09:56:39+00:00"
+    },
+    {
+      "id": "a95819306d3d6c34",
+      "kind": "cve",
+      "cve": "CVE-2026-137449",
+      "title": "CVE-2026-137449",
+      "summary": "Cross-Site request forgery (CSRF) vulnerability in DivvyDrive Bilişim Teknolojileri A.Ş. DivvyDrive allows Cross Site Request Forgery. This issue affects DivvyDrive: from 4.8.3.2 before 4.8.3.13.",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137449",
+      "published": "2026-12-04T09:17:05.277000+00:00"
+    },
+    {
+      "id": "d90d73473f8a4743",
+      "kind": "research",
+      "cve": null,
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique i…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "published": "2026-12-04T07:26:58+00:00"
+    },
+    {
+      "id": "f826bc33c8c8176e",
+      "kind": "research",
+      "cve": null,
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the schem…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "published": "2026-12-04T07:08:57+00:00"
+    },
     {
       "id": "288c6af36bf1835d",
       "kind": "cve",
@@ -18,23 +341,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144510",
       "published": "2026-12-04T06:17:36.753000+00:00"
-    },
-    {
-      "id": "9d5834c2da9734ad",
-      "kind": "cve",
-      "cve": "CVE-2026-136988",
-      "title": "CVE-2026-136988",
-      "summary": "The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJ…",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136988",
-      "published": "2026-12-04T05:19:04.407000+00:00"
     },
     {
       "id": "00eb51171ea8a03c",
@@ -71,23 +377,6 @@
       "published": "2026-12-04T02:30:12+00:00"
     },
     {
-      "id": "58be932b283713a6",
-      "kind": "cve",
-      "cve": "CVE-2026-144679",
-      "title": "CVE-2026-144679",
-      "summary": "Thanos through 0.42.5 contains a path traversal vulnerability in Receive that allows unauthenticated remote-write clients to target the data directory by supplying '.' or '..' as the tenant ID. Attackers can send one write with such a THANO…",
-      "severity": "HIGH",
-      "score": 7.4,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144679",
-      "published": "2026-12-04T02:17:14.570000+00:00"
-    },
-    {
       "id": "80d8143f5cfbf89c",
       "kind": "cve",
       "cve": "CVE-2026-144677",
@@ -103,40 +392,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144677",
       "published": "2026-12-04T02:17:14.203000+00:00"
-    },
-    {
-      "id": "395ab40379baaeb9",
-      "kind": "cve",
-      "cve": "CVE-2026-144674",
-      "title": "CVE-2026-144674",
-      "summary": "UVdesk core-framework through 1.1.7 contains a missing authorization vulnerability in EmailSettingsXHR::updateSettingsXHR that allows any authenticated agent to overwrite config/packages/uvdesk.yaml by submitting unescaped JSON fields. Atta…",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144674",
-      "published": "2026-12-04T02:17:13.637000+00:00"
-    },
-    {
-      "id": "c7039d2a62e6e2ae",
-      "kind": "cve",
-      "cve": "CVE-2026-144673",
-      "title": "CVE-2026-144673",
-      "summary": "UVdesk core-framework through 1.1.7 contains a privilege escalation vulnerability that allows agents with the agent-management privilege to create Super Admin accounts via createAgent. Attackers can submit ROLE_SUPER_ADMIN in user_form[role…",
-      "severity": "HIGH",
-      "score": 7.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144673",
-      "published": "2026-12-04T02:17:13.447000+00:00"
     },
     {
       "id": "423213353c99d021",
@@ -239,23 +494,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144590",
       "published": "2026-12-04T02:17:03.010000+00:00"
-    },
-    {
-      "id": "5ccaff2ea05f5395",
-      "kind": "cve",
-      "cve": "CVE-2026-144588",
-      "title": "CVE-2026-144588",
-      "summary": "turbo-graph 2.8.9 before 3.0.0 contains a cross-site request forgery vulnerability that allows malicious web pages to run Turborepo tasks because the /api/run and /api/graph handlers lack Origin, Referer, Host or token checks. Attackers can…",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144588",
-      "published": "2026-12-04T02:17:02.607000+00:00"
     },
     {
       "id": "ac174c494c8f3c3c",
@@ -989,23 +1227,6 @@
       "published": "2026-12-03T07:17:29.600000+00:00"
     },
     {
-      "id": "c4cb6419ac826881",
-      "kind": "cve",
-      "cve": "CVE-2026-19689",
-      "title": "CVE-2026-19689",
-      "summary": "An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users with administrator privileges to write…",
-      "severity": "HIGH",
-      "score": 8.7,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19689",
-      "published": "2026-12-03T07:17:29.290000+00:00"
-    },
-    {
       "id": "80c1c093f269de94",
       "kind": "cve",
       "cve": "CVE-2026-19216",
@@ -1106,23 +1327,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
       "published": "2026-12-03T07:17:24.770000+00:00"
-    },
-    {
-      "id": "4bb6a1f0026d008a",
-      "kind": "cve",
-      "cve": "CVE-2026-13660",
-      "title": "CVE-2026-13660",
-      "summary": "A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13660",
-      "published": "2026-12-03T07:17:23.807000+00:00"
     },
     {
       "id": "443d24a5841debfc",
@@ -2451,23 +2655,6 @@
       "published": "2026-11-30T17:53:41+00:00"
     },
     {
-      "id": "b1fc74a6628a0ef6",
-      "kind": "research",
-      "cve": null,
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly run…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "published": "2026-11-30T16:38:52+00:00"
-    },
-    {
       "id": "29b054e24c462f45",
       "kind": "research",
       "cve": null,
@@ -2483,23 +2670,6 @@
       "product": "",
       "url": "https://isc.sans.edu/diary/rss/33556",
       "published": "2026-11-30T16:34:34+00:00"
-    },
-    {
-      "id": "caa96ee1b4812f07",
-      "kind": "research",
-      "cve": null,
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized log…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "published": "2026-11-30T16:02:56+00:00"
     },
     {
       "id": "248ec7d99c83bdb0",
@@ -2519,23 +2689,6 @@
       "published": "2026-11-30T15:41:06+00:00"
     },
     {
-      "id": "159ce0fc46d88fb5",
-      "kind": "research",
-      "cve": null,
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into product…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "published": "2026-11-30T15:16:38+00:00"
-    },
-    {
       "id": "6723a06857325266",
       "kind": "research",
       "cve": "CVE-2026-125958",
@@ -2551,57 +2704,6 @@
       "product": "",
       "url": "https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages",
       "published": "2026-11-30T14:00:00+00:00"
-    },
-    {
-      "id": "b831fe007cf6ea92",
-      "kind": "research",
-      "cve": null,
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers discl…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "published": "2026-11-30T12:23:02+00:00"
-    },
-    {
-      "id": "f4a18e057393d37e",
-      "kind": "research",
-      "cve": null,
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its ab…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "published": "2026-11-30T12:04:14+00:00"
-    },
-    {
-      "id": "1a7aa26c3e9193a4",
-      "kind": "research",
-      "cve": null,
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing,…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "published": "2026-11-30T10:43:14+00:00"
     },
     {
       "id": "357f464dc28024dd",
@@ -3404,23 +3506,6 @@
       "published": "2026-11-16T16:24:38+00:00"
     },
     {
-      "id": "3b87238b7a6c25b8",
-      "kind": "research",
-      "cve": null,
-      "title": "REVEL·IO Scan",
-      "summary": "",
-      "severity": "",
-      "score": null,
-      "source": "Synacktiv",
-      "tags": [
-        "RESEARCH"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1idVhlTG9NUDFKS1lPRzFaQlNRN3pYTzRvcTNtbGxxS1dDblIzUjVqMmhtSUptSmNoMGQ1cGFpWVlwdE5IMkNSaEw1UUthVE15SjI0?oc=5",
-      "published": "2026-11-14T01:11:00+00:00"
-    },
-    {
       "id": "862c3998dd63db20",
       "kind": "research",
       "cve": null,
@@ -3487,40 +3572,6 @@
       "product": "Multiple Products",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
       "published": "2026-11-13T00:00:00+00:00"
-    },
-    {
-      "id": "cc3fffb5e57ba1ba",
-      "kind": "research",
-      "cve": null,
-      "title": "SQL Injection and Stored XSS Vulnerabilities in GLPI 11",
-      "summary": "",
-      "severity": "",
-      "score": null,
-      "source": "Synacktiv",
-      "tags": [
-        "RESEARCH"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQVRTVmxLcVFsMEN1SzJKWl9BOTFDN1d4TWt4d0x5U0oyZHhJS1ZpSkljRF9rbHJUZHZGcVdzanVkdUExclMxc0lZSWdOYm4xTE9rRXJsNV8tVFpLQ0Y2OXpiRXEwWTNKbUtjclFJbWVjR3hDNzNLSVJjQ2JqNldaS2NGNURyV0hCaG5iUUVoU0pTZw?oc=5",
-      "published": "2026-11-12T20:27:06+00:00"
-    },
-    {
-      "id": "0b377d6a3cded9d4",
-      "kind": "research",
-      "cve": null,
-      "title": "REVEL·IO",
-      "summary": "",
-      "severity": "",
-      "score": null,
-      "source": "Synacktiv",
-      "tags": [
-        "RESEARCH"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zelJxaklsSnZ3cEx4SEdRM3Q3V011QTEzSE1PaFhvbUxSVWlOU3lEVC1JbjI4SndoRjVaWGJ6elBWSTJReHlmYW14UVU?oc=5",
-      "published": "2026-11-12T16:45:47+00:00"
     },
     {
       "id": "8cdc4a0f74c83bb2",
@@ -3708,23 +3759,6 @@
       "product": "Chromium",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
       "published": "2026-11-10T00:00:00+00:00"
-    },
-    {
-      "id": "12255c71dcb5bcb5",
-      "kind": "research",
-      "cve": null,
-      "title": "Star Wars Episode I: Racer",
-      "summary": "",
-      "severity": "",
-      "score": null,
-      "source": "Synacktiv",
-      "tags": [
-        "RESEARCH"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycXdYd0JrWWJudHh1OGoyMG9kV2szZGxCbFNVRHpGbTRLbzZZTHhaS1k4OU5JZWVIN1lGeEFtMFBIdFUzUWUxZ1JvY3BtZGtEaXN4X3VuRWVZVDg5VGxLaml2RVZjMWRaTFBaY09zVVk?oc=5",
-      "published": "2026-11-09T08:00:00+00:00"
     },
     {
       "id": "18b063bb65372ac3",
@@ -4217,40 +4251,6 @@
       "vendor": "Plex",
       "product": "Media Server",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96655",
-      "published": "2026-10-20T00:00:00+00:00"
-    },
-    {
-      "id": "ab7b39d4b42730a5",
-      "kind": "cve",
-      "cve": "CVE-2026-96654",
-      "title": "Plex Media Server Improper Neutralization of Encoded URI Schemes in a Web Page Vulnerability",
-      "summary": "Plex Media Server contains an improper neutralization of encoded URI schemes in a web page vulnerability that could allow an attacker to call other plugins' functions and supply their own parameters. This vulnerability can be chained with C…",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Plex",
-      "product": "Media Server",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96654",
-      "published": "2026-10-20T00:00:00+00:00"
-    },
-    {
-      "id": "1ed35cccab06cc73",
-      "kind": "cve",
-      "cve": "CVE-2026-96652",
-      "title": "Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
-      "summary": "Plex Media Server contains a server-side request forgery (SSRF) vulnerability which could allow an attacker using any X-Plex-Token value to include a full URL in the 'protocol' parameter and force the Plex server to POST to the attacker's c…",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Plex",
-      "product": "Media Server",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-96652",
       "published": "2026-10-20T00:00:00+00:00"
     }
   ]
