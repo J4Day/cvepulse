@@ -1,7 +1,1520 @@
 {
-  "generated": "2026-12-09T07:22:14.695576+00:00",
+  "generated": "2026-12-09T22:57:03.662864+00:00",
   "count": 250,
   "items": [
+    {
+      "id": "9472fc645bfce80e",
+      "kind": "cve",
+      "cve": "CVE-2026-149132",
+      "title": "CVE-2026-149132",
+      "summary": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that…",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
+      "published": "2026-12-09T22:17:56.793000+00:00"
+    },
+    {
+      "id": "772fb812fba02358",
+      "kind": "cve",
+      "cve": "CVE-2026-87049",
+      "title": "CVE-2026-87049",
+      "summary": "A flaw was found in operator-foundry. Untrusted external actors can exploit over-permissive GitHub access tokens and Google Cloud Platform (GCP) Workload Identity Federation credentials granted to a third-party reusable workflow. By invokin…",
+      "severity": "HIGH",
+      "score": 8.7,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87049",
+      "published": "2026-12-09T20:31:38.813000+00:00"
+    },
+    {
+      "id": "00deac5d7cbec52e",
+      "kind": "cve",
+      "cve": "CVE-2026-74246",
+      "title": "CVE-2026-74246",
+      "summary": "A flaw was found in Red Hat Quay's custom build trigger handler. This vulnerability allows a user with organization repository administrative privileges and the FEATURE_BUILD_SUPPORT enabled to read arbitrary files on the build worker. This…",
+      "severity": "HIGH",
+      "score": 7.7,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-74246",
+      "published": "2026-12-09T20:29:07.543000+00:00"
+    },
+    {
+      "id": "c0804d7497c950dc",
+      "kind": "cve",
+      "cve": "CVE-2026-149106",
+      "title": "CVE-2026-149106",
+      "summary": "SGLang through 1.0.0 contains a denial of service vulnerability that allows unauthenticated attackers to crash the server by submitting token IDs outside the model vocabulary. Attackers can send an input_ids value of vocab_size or greater t…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149106",
+      "published": "2026-12-09T20:25:04.970000+00:00"
+    },
+    {
+      "id": "d2e37c5f2c2f49c4",
+      "kind": "cve",
+      "cve": "CVE-2026-149105",
+      "title": "CVE-2026-149105",
+      "summary": "Lakasir before 1.2.0 contains a missing authentication vulnerability that allows unauthenticated attackers to download shop reports via the /member/*-report/generate routes in routes/tenant.php. Attackers can request selling, cashier, produ…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149105",
+      "published": "2026-12-09T20:25:04.683000+00:00"
+    },
+    {
+      "id": "41b66eb152eb4903",
+      "kind": "cve",
+      "cve": "CVE-2026-149095",
+      "title": "CVE-2026-149095",
+      "summary": "YiShaAdmin through 3.1 contains an unauthenticated path traversal vulnerability in FileController.DeleteFile that allows remote attackers to delete arbitrary files by supplying '..' sequences in filePath. Attackers can send a POST request t…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149095",
+      "published": "2026-12-09T20:25:01.020000+00:00"
+    },
+    {
+      "id": "892d0c91ff5154bb",
+      "kind": "cve",
+      "cve": "CVE-2026-149092",
+      "title": "CVE-2026-149092",
+      "summary": "DRYTRIX TimeTracker before 5.23.0 contains a password reset poisoning vulnerability that allows unauthenticated attackers to redirect reset links by injecting Host or X-Forwarded-Host headers. Attackers can submit POST /forgot-password with…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149092",
+      "published": "2026-12-09T20:25:00.247000+00:00"
+    },
+    {
+      "id": "9fac324d0147f69d",
+      "kind": "cve",
+      "cve": "CVE-2026-149087",
+      "title": "CVE-2026-149087",
+      "summary": "Trafilatura 0.8.2 before 2.4.0 contains an inefficient regular expression vulnerability in SitemapObject.extract_sitemap_langlinks() that allows remote unauthenticated attackers to cause denial of service. Attackers can serve crafted sitema…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149087",
+      "published": "2026-12-09T20:24:59.110000+00:00"
+    },
+    {
+      "id": "a0cce9f1f111013b",
+      "kind": "cve",
+      "cve": "CVE-2026-149078",
+      "title": "CVE-2026-149078",
+      "summary": "Atomica before 1.32.6 contains a code injection vulnerability in parse_function() in atomica/function_parser.py that allows attackers to escape the sandbox restricting parameter Function strings in framework workbooks. Attackers can use ful…",
+      "severity": "HIGH",
+      "score": 7.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149078",
+      "published": "2026-12-09T20:24:57.250000+00:00"
+    },
+    {
+      "id": "0fa4e5b3acb525dd",
+      "kind": "cve",
+      "cve": "CVE-2026-149077",
+      "title": "CVE-2026-149077",
+      "summary": "NASA JPL ION-DTN before 4.2.1-a.1 contains a heap-based buffer overflow in the bputa CFDP receive adapter that copies bundle data without checking length. Remote unauthenticated DTN peers can deliver a bundle ADU larger than 65535 bytes to…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149077",
+      "published": "2026-12-09T20:24:57.057000+00:00"
+    },
+    {
+      "id": "28869b1ad8ab8252",
+      "kind": "cve",
+      "cve": "CVE-2026-149074",
+      "title": "CVE-2026-149074",
+      "summary": "Shairport Sync before 5.8 built with AirPlay 2 support contains an uninitialized pointer free in handle_get_info() in rtsp.c, allowing unauthenticated attackers to crash the daemon. Attackers can send a single GET /info request to the RTSP…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149074",
+      "published": "2026-12-09T20:24:56.497000+00:00"
+    },
+    {
+      "id": "ca9d9e64c98fd289",
+      "kind": "cve",
+      "cve": "CVE-2026-149069",
+      "title": "CVE-2026-149069",
+      "summary": "Openship through 3.0 contains a missing authorization vulnerability in the Keystone User list that allows any signed-in user to delete other user accounts via the deleteUser and deleteUsers GraphQL mutations. Attackers can target victims in…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149069",
+      "published": "2026-12-09T20:24:55.543000+00:00"
+    },
+    {
+      "id": "4cb49c076814b997",
+      "kind": "cve",
+      "cve": "CVE-2026-149068",
+      "title": "CVE-2026-149068",
+      "summary": "Algernon before 1.19.0 contains a permission bypass vulnerability in domain mode that allows unauthenticated attackers to escape per-site document roots by sending a dot-prefixed Host header. Attackers can send Host: . and request / /admin/…",
+      "severity": "HIGH",
+      "score": 8.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149068",
+      "published": "2026-12-09T20:24:55.350000+00:00"
+    },
+    {
+      "id": "9c193c95d4c0d352",
+      "kind": "cve",
+      "cve": "CVE-2026-149030",
+      "title": "CVE-2026-149030",
+      "summary": "D-Link DSL-224 firmware 2.5.0 through 3.0.10 contains a stack-based buffer overflow in the /sbin/tr069 Connection Request Digest authentication handler on TCP port 8999. Unauthenticated attackers can send oversized nonce, nc, cnonce, or qop…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149030",
+      "published": "2026-12-09T20:24:53.777000+00:00"
+    },
+    {
+      "id": "da7e896d9f1ee3b6",
+      "kind": "cve",
+      "cve": "CVE-2026-149027",
+      "title": "CVE-2026-149027",
+      "summary": "Cursor through 3.9.8 contains a user interface misrepresentation vulnerability in the mcp/install deeplink handler that allows attackers to conceal malicious commands by padding arguments with tab characters. Attackers can nest a double-URL…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149027",
+      "published": "2026-12-09T20:24:53.167000+00:00"
+    },
+    {
+      "id": "3b0d6be082627148",
+      "kind": "cve",
+      "cve": "CVE-2026-148949",
+      "title": "CVE-2026-148949",
+      "summary": "C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 contains a cross-site request forgery vulnerability because its web management interface lacks anti-CSRF tokens on state-changing requests. Attackers can induce an authenticated a…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148949",
+      "published": "2026-12-09T20:24:52.837000+00:00"
+    },
+    {
+      "id": "468b53939c54f004",
+      "kind": "cve",
+      "cve": "CVE-2026-148947",
+      "title": "CVE-2026-148947",
+      "summary": "C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to hijack administrator sessions because the web interface keeps one global session st…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148947",
+      "published": "2026-12-09T20:24:52.490000+00:00"
+    },
+    {
+      "id": "8b707741c950cb5b",
+      "kind": "cve",
+      "cve": "CVE-2026-148946",
+      "title": "CVE-2026-148946",
+      "summary": "valkey-search 1.1.0 through 1.3.0 contains an algorithmic complexity vulnerability in Scanner::PopDouble() that copies remaining input before every strtod call, causing quadratic parsing time. Attackers able to issue FT.AGGREGATE commands c…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148946",
+      "published": "2026-12-09T20:24:52.310000+00:00"
+    },
+    {
+      "id": "b4b49d417ff3f372",
+      "kind": "cve",
+      "cve": "CVE-2026-148942",
+      "title": "CVE-2026-148942",
+      "summary": "pdfminer.six through 20260107 contains an infinite loop vulnerability in resolve1() and resolve_all() in pdfminer/pdftypes.py, which follow indirect references without cycle detection. Attackers can supply a crafted PDF with a self-referenc…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148942",
+      "published": "2026-12-09T20:24:51.567000+00:00"
+    },
+    {
+      "id": "6dc1d2fe57a61b9d",
+      "kind": "cve",
+      "cve": "CVE-2026-148933",
+      "title": "CVE-2026-148933",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in create_portallogin.php that allows users with portal administration rights to create credentials for squad-restricted patients without a squad check. Attackers can creat…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148933",
+      "published": "2026-12-09T20:24:50.520000+00:00"
+    },
+    {
+      "id": "98d9c30d059e26ca",
+      "kind": "cve",
+      "cve": "CVE-2026-148929",
+      "title": "CVE-2026-148929",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in sl_eob_patient_note.php that allows authenticated accounting users to access restricted patient billing notes by supplying an arbitrary patient_id. Attackers with only a…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148929",
+      "published": "2026-12-09T20:24:49.070000+00:00"
+    },
+    {
+      "id": "7b624aad82db5f0e",
+      "kind": "cve",
+      "cve": "CVE-2026-148925",
+      "title": "CVE-2026-148925",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in PortalPatientAccessGuard and portal document controllers that allows portal-enabled staff users to bypass patient squad restrictions. Attackers can request /portal/patie…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148925",
+      "published": "2026-12-09T20:24:45.547000+00:00"
+    },
+    {
+      "id": "fb3ddb400d5a85d1",
+      "kind": "cve",
+      "cve": "CVE-2026-148924",
+      "title": "CVE-2026-148924",
+      "summary": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in user_settings.php that allows authenticated backend users to override security-sensitive globals by using uppercase GLOBAL: setting keys. Attackers can redirect LDAP aut…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148924",
+      "published": "2026-12-09T20:24:45.223000+00:00"
+    },
+    {
+      "id": "44e4571f6a2326b1",
+      "kind": "cve",
+      "cve": "CVE-2026-148923",
+      "title": "CVE-2026-148923",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in eight endpoints, including find_patient_popup.php, multi_patients_finder_ajax.php, document_helpers.php, rule_setting.php, addlistitem.php, and execute_pat_reminder.php,…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148923",
+      "published": "2026-12-09T20:24:44.693000+00:00"
+    },
+    {
+      "id": "19c58fcc32e83e98",
+      "kind": "cve",
+      "cve": "CVE-2026-148921",
+      "title": "CVE-2026-148921",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in fee_sheet/new.php that allows authenticated users to save billing lines without patient squad checks. Attackers with fee-sheet write access can POST billing data for res…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148921",
+      "published": "2026-12-09T20:24:44.203000+00:00"
+    },
+    {
+      "id": "f4a7c794c43be901",
+      "kind": "cve",
+      "cve": "CVE-2026-148912",
+      "title": "CVE-2026-148912",
+      "summary": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in the patient portal GenericRouter that lets any authenticated staff user skip route-level ACL checks because bootstrap_pid is unset. Attackers can call portal API routes,…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148912",
+      "published": "2026-12-09T20:24:42.453000+00:00"
+    },
+    {
+      "id": "77beea0e6d53399f",
+      "kind": "cve",
+      "cve": "CVE-2026-148910",
+      "title": "CVE-2026-148910",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in multiple Zend modules that allows any authenticated user to reach controllers lacking ACL checks by direct URL. Low-privilege attackers can inject fabricated clinical da…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148910",
+      "published": "2026-12-09T20:24:42.043000+00:00"
+    },
+    {
+      "id": "a0a0fdd2a1cbd5af",
+      "kind": "cve",
+      "cve": "CVE-2026-148909",
+      "title": "CVE-2026-148909",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ajax/upload.php that allows authenticated staff users to access other patients' DICOM viewer state by supplying a global doc_id. Attackers with patients/docs acc…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148909",
+      "published": "2026-12-09T20:24:41.863000+00:00"
+    },
+    {
+      "id": "20b195b075055ecb",
+      "kind": "cve",
+      "cve": "CVE-2026-148907",
+      "title": "CVE-2026-148907",
+      "summary": "OpenEMR before 8.6.0 contains IDOR and missing authorization flaws in the Comlink Telehealth module, whose TeleconferenceRoomController trusts a user-supplied eid and whose moduleConfig.php lacks an ACL check. Authenticated low-privilege us…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148907",
+      "published": "2026-12-09T20:24:41.390000+00:00"
+    },
+    {
+      "id": "6809c6e66b9e9481",
+      "kind": "cve",
+      "cve": "CVE-2026-148905",
+      "title": "CVE-2026-148905",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Prior Authorization Manager public/index.php that lets authenticated users bypass patient squad restrictions. Attackers with module access can read and alter authori…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148905",
+      "published": "2026-12-09T20:24:40.750000+00:00"
+    },
+    {
+      "id": "f2e765405bb687d9",
+      "kind": "cve",
+      "cve": "CVE-2026-148901",
+      "title": "CVE-2026-148901",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the Standard REST Document API that allows authenticated API clients to bypass patient squad restrictions. Attackers holding a bearer token with patients/docs access can…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148901",
+      "published": "2026-12-09T20:24:40.080000+00:00"
+    },
+    {
+      "id": "a2b9edf9e98c25e7",
+      "kind": "cve",
+      "cve": "CVE-2026-148897",
+      "title": "CVE-2026-148897",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the module ACL AclController ajaxAction that allows low-privileged users to modify module group ACLs without an admin check or CSRF token. Attackers can POST save_acl_ad…",
+      "severity": "HIGH",
+      "score": 8.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148897",
+      "published": "2026-12-09T20:24:39.013000+00:00"
+    },
+    {
+      "id": "0bf2be393ee2dfd4",
+      "kind": "cve",
+      "cve": "CVE-2026-148888",
+      "title": "CVE-2026-148888",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in library/ESign/Form/Controller.php that allows authenticated clinical users to bypass encounter sensitivity and patient squad checks. Attackers can POST to the esign_form…",
+      "severity": "HIGH",
+      "score": 7.6,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148888",
+      "published": "2026-12-09T20:24:37.197000+00:00"
+    },
+    {
+      "id": "3120af82b30ef492",
+      "kind": "cve",
+      "cve": "CVE-2026-148881",
+      "title": "CVE-2026-148881",
+      "summary": "OpenEMR before 8.6.0 contains an insecure direct object reference in portal/lib/doc_lib.php whose audit_delete branch deletes portal documents and marks portal activity rows deleted using user-supplied delete_id and update_id values without…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148881",
+      "published": "2026-12-09T20:24:36.097000+00:00"
+    },
+    {
+      "id": "160eadf0d2043945",
+      "kind": "cve",
+      "cve": "CVE-2026-148873",
+      "title": "CVE-2026-148873",
+      "summary": "OpenEMR before 8.6.0 contains a stored cross-site scripting vulnerability in labdata.php, which renders procedure result codes into an unquoted HTML attribute where whitespace is not escaped. Authenticated users with the patients/lab ACL ca…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148873",
+      "published": "2026-12-09T20:24:34.483000+00:00"
+    },
+    {
+      "id": "3af34a150b647727",
+      "kind": "cve",
+      "cve": "CVE-2026-148869",
+      "title": "CVE-2026-148869",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in usergroup_admin.php that lets restricted administrators modify higher-privileged non-superuser accounts. Attackers with the admin/users ACL can send crafted update POST…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148869",
+      "published": "2026-12-09T20:24:31.860000+00:00"
+    },
+    {
+      "id": "22c53fb74b0c72fc",
+      "kind": "cve",
+      "cve": "CVE-2026-148860",
+      "title": "CVE-2026-148860",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in messages/save.php that allows authenticated staff users to bypass patient squad restrictions. Attackers can invoke the sms_search, new_recall, or delete_Recall actions d…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148860",
+      "published": "2026-12-09T20:24:29.990000+00:00"
+    },
+    {
+      "id": "4226ed2c58fc574e",
+      "kind": "cve",
+      "cve": "CVE-2026-148854",
+      "title": "CVE-2026-148854",
+      "summary": "OpenEMR before 8.6.0 contains a missing authorization vulnerability in the patient portal OnsiteDocument API that lets staff with only the patientportal/portal ACL access any patient's portal documents. Attackers can pass an arbitrary patie…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148854",
+      "published": "2026-12-09T20:24:28.780000+00:00"
+    },
+    {
+      "id": "c2341947c8e07524",
+      "kind": "cve",
+      "cve": "CVE-2026-147811",
+      "title": "CVE-2026-147811",
+      "summary": "CERN File Transfer Service (FTS3) REST API (fts-rest-flask) before 3.14.5 contains an argument injection vulnerability that allows authenticated attackers to add arbitrary command-line options to the fts_url_copy transfer agent by submittin…",
+      "severity": "HIGH",
+      "score": 8.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147811",
+      "published": "2026-12-09T20:24:22.460000+00:00"
+    },
+    {
+      "id": "90b33536c3a77e68",
+      "kind": "cve",
+      "cve": "CVE-2026-147500",
+      "title": "CVE-2026-147500",
+      "summary": "Wazuh Manager from 4.2.0 before 4.14.10 contains a path traversal vulnerability in wazuh-analysisd doDiff() that allows remote unauthenticated attackers to write files outside the diff directory via crafted syslog hostnames. Attackers can s…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147500",
+      "published": "2026-12-09T20:24:12.843000+00:00"
+    },
+    {
+      "id": "15183930d0a9cc17",
+      "kind": "cve",
+      "cve": "CVE-2026-147499",
+      "title": "CVE-2026-147499",
+      "summary": "Wazuh Manager from 4.14.6 before 4.14.10 contains a path traversal vulnerability in delete_diff() that allows authenticated non-administrator API users to delete the /var/ossec/queue directory by registering an agent named '..'. Attackers w…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147499",
+      "published": "2026-12-09T20:24:12.650000+00:00"
+    },
+    {
+      "id": "60b6bc891d2c3dcf",
+      "kind": "cve",
+      "cve": "CVE-2026-147495",
+      "title": "CVE-2026-147495",
+      "summary": "Wazuh API from 4.9.0 before 4.14.10 contains a denial of service vulnerability in WazuhAccessLoggerMiddleware that allows unauthenticated attackers to stop wazuh-apid because request bodies are buffered without size limits before authentica…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147495",
+      "published": "2026-12-09T20:24:11.837000+00:00"
+    },
+    {
+      "id": "6998dbeb576bdfdd",
+      "kind": "cve",
+      "cve": "CVE-2026-123428",
+      "title": "CVE-2026-123428",
+      "summary": "OpenEMR 8.2.0 before 8.6.0 contains a stored cross-site scripting vulnerability in portal/messaging/js/messages.js that renders entity-decoded message bodies via innerHTML without escaping. Authenticated portal patients can send entity-enco…",
+      "severity": "HIGH",
+      "score": 7.6,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123428",
+      "published": "2026-12-09T20:23:16.797000+00:00"
+    },
+    {
+      "id": "f59acb941d68ba48",
+      "kind": "cve",
+      "cve": "CVE-2026-123423",
+      "title": "CVE-2026-123423",
+      "summary": "OpenEMR before 8.6.0 contains an authentication bypass vulnerability that allows attackers with a user's password to skip TOTP or U2F verification in the OAuth2 authorization-code flow. Attackers can ignore the TOTP form, post the consent f…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123423",
+      "published": "2026-12-09T20:23:16.510000+00:00"
+    },
+    {
+      "id": "a5e2fa3ff7f6cffb",
+      "kind": "cve",
+      "cve": "CVE-2026-122184",
+      "title": "CVE-2026-122184",
+      "summary": "Heap-based buffer overflow in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122184",
+      "published": "2026-12-09T20:23:07.983000+00:00"
+    },
+    {
+      "id": "67bd34f2ed2e923d",
+      "kind": "cve",
+      "cve": "CVE-2026-112196",
+      "title": "CVE-2026-112196",
+      "summary": "The Stork REST API endpoint GET /sse?stream=message is exposed with no authentication required. This issue affects Stork versions 0.1.0 through 2.6.0.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112196",
+      "published": "2026-12-09T20:21:38.913000+00:00"
+    },
+    {
+      "id": "f968ecd8c70f6289",
+      "kind": "research",
+      "cve": null,
+      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW . &#xd;",
+      "severity": "",
+      "score": null,
+      "source": "SANS ISC",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://isc.sans.edu/diary/rss/33592",
+      "published": "2026-12-09T18:20:17+00:00"
+    },
+    {
+      "id": "f3923ece83c85e9f",
+      "kind": "research",
+      "cve": null,
+      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd; Everything in this diary assumes one thing about your setup. Your site sits behind a WAF, and the orig…",
+      "severity": "",
+      "score": null,
+      "source": "SANS ISC",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://isc.sans.edu/diary/rss/33594",
+      "published": "2026-12-09T18:12:08+00:00"
+    },
+    {
+      "id": "9bb4bb039a5deb8e",
+      "kind": "research",
+      "cve": null,
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "published": "2026-12-09T17:28:54+00:00"
+    },
+    {
+      "id": "e55cb1dc94e12905",
+      "kind": "cve",
+      "cve": "CVE-2026-75127",
+      "title": "CVE-2026-75127",
+      "summary": "mx-space mx-core before 15.2.0 contains a server-side request forgery vulnerability in the isPrivateIpv6() check of the shared outbound URL guard in apps/core/src/processors/agent-browser/url-guard.ts that allows unauthenticated attackers t…",
+      "severity": "HIGH",
+      "score": 7.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-75127",
+      "published": "2026-12-09T15:56:23.740000+00:00"
+    },
+    {
+      "id": "39441ec13fa995e9",
+      "kind": "cve",
+      "cve": "CVE-2026-147802",
+      "title": "CVE-2026-147802",
+      "summary": "borg-ui before 2.3.4 contains an argument injection vulnerability in its SSH connection handling that allows authenticated attackers to execute arbitrary operating system commands on the server by supplying an SSH username that begins with…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147802",
+      "published": "2026-12-09T15:56:18.310000+00:00"
+    },
+    {
+      "id": "1eb3d878134357df",
+      "kind": "cve",
+      "cve": "CVE-2026-147801",
+      "title": "CVE-2026-147801",
+      "summary": "JumpServer from 3.0.0 before 5.1.0 contains a server-side template injection vulnerability in the Ansible automation inventory that allows authenticated users with database asset management permission to execute arbitrary operating system c…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147801",
+      "published": "2026-12-09T15:56:18.030000+00:00"
+    },
+    {
+      "id": "721ba11758fd4b17",
+      "kind": "cve",
+      "cve": "CVE-2026-148830",
+      "title": "CVE-2026-148830",
+      "summary": "many-notes before 0.19.0 contains an incomplete fix for a prior path traversal vulnerability, allowing authenticated attackers to escape the vault boundary by uploading a ZIP archive whose filename (e.g. '...zip') is used unvalidated as the…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148830",
+      "published": "2026-12-09T15:19:01.250000+00:00"
+    },
+    {
+      "id": "b7146e7dbeea75c3",
+      "kind": "cve",
+      "cve": "CVE-2026-148718",
+      "title": "CVE-2026-148718",
+      "summary": "plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in the binary property list parser where the offset table is validated for bounds but not for duplicate entries, allowing multiple distinct object indices to…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148718",
+      "published": "2026-12-09T15:19:00.630000+00:00"
+    },
+    {
+      "id": "e6919f359fce675b",
+      "kind": "cve",
+      "cve": "CVE-2026-147797",
+      "title": "CVE-2026-147797",
+      "summary": "context-mode before 2.0.0 contains a server-side request forgery vulnerability in the classifyIp guard used by the ctx_fetch_and_index tool that allows remote attackers to reach loopback services and cloud instance metadata endpoints by sup…",
+      "severity": "HIGH",
+      "score": 8.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147797",
+      "published": "2026-12-09T15:18:45.113000+00:00"
+    },
+    {
+      "id": "7d6f82841331ccbd",
+      "kind": "cve",
+      "cve": "CVE-2026-147792",
+      "title": "CVE-2026-147792",
+      "summary": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/pub…",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
+      "published": "2026-12-09T15:18:44.053000+00:00"
+    },
+    {
+      "id": "5b9797a2fed9f13f",
+      "kind": "cve",
+      "cve": "CVE-2026-147791",
+      "title": "CVE-2026-147791",
+      "summary": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under…",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791",
+      "published": "2026-12-09T15:18:43.860000+00:00"
+    },
+    {
+      "id": "610cae9c836d7cff",
+      "kind": "cve",
+      "cve": "CVE-2026-138620",
+      "title": "CVE-2026-138620",
+      "summary": "A flaw was found in grub2. Negative width or height values from an unsigned theme file can be stored in unsigned viewport dimensions. Integer wrap in viewport clamping can leave an oversized viewport, allowing graphical menu drawing to writ…",
+      "severity": "HIGH",
+      "score": 8.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138620",
+      "published": "2026-12-09T15:18:15.580000+00:00"
+    },
+    {
+      "id": "61ca4fcdb77250e0",
+      "kind": "cve",
+      "cve": "CVE-2026-136678",
+      "title": "CVE-2026-136678",
+      "summary": "A flaw was found in grub2's XFS filesystem driver. When parsing a single-extent XFS directory, grub2 uses an untrusted on-disk leaf_count to compute the end of directory entries without adequate bounds checks. A local attacker who can prese…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136678",
+      "published": "2026-12-09T15:18:14.577000+00:00"
+    },
+    {
+      "id": "948d6f5b32c2d03a",
+      "kind": "research",
+      "cve": null,
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distribut…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "published": "2026-12-09T14:54:01+00:00"
+    },
+    {
+      "id": "8723576118b67902",
+      "kind": "research",
+      "cve": null,
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "published": "2026-12-09T14:27:04+00:00"
+    },
+    {
+      "id": "5c89b66aa0e548d8",
+      "kind": "research",
+      "cve": null,
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint sa…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "published": "2026-12-09T12:40:00+00:00"
+    },
+    {
+      "id": "a6e1f2d0eb7a65a2",
+      "kind": "cve",
+      "cve": "CVE-2026-128112",
+      "title": "CVE-2026-128112",
+      "summary": "The Awesome Support – WordPress HelpDesk & Support Plugin plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 6.4.2 This is due to the plugin not properly verifying that a user is authorized to p…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128112",
+      "published": "2026-12-09T12:17:06.943000+00:00"
+    },
+    {
+      "id": "e1edf236ba7235e9",
+      "kind": "research",
+      "cve": null,
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap betw…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "published": "2026-12-09T11:30:00+00:00"
+    },
+    {
+      "id": "738d16ee7a8154d2",
+      "kind": "research",
+      "cve": "CVE-2026-142748",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a c…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "published": "2026-12-09T11:26:24+00:00"
+    },
+    {
+      "id": "f26f810f9e200243",
+      "kind": "cve",
+      "cve": "CVE-2026-128822",
+      "title": "CVE-2026-128822",
+      "summary": "Improper neutralization of special elements used in an OS command ('OS command injection') vulnerability in Talentsoft Yazılım e-BAP allows OS Command Injection. This issue affects e-BAP: before 49129.",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128822",
+      "published": "2026-12-09T11:17:07.600000+00:00"
+    },
+    {
+      "id": "1726a447b5551293",
+      "kind": "research",
+      "cve": null,
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "published": "2026-12-09T11:07:42+00:00"
+    },
+    {
+      "id": "922c40de23a803f3",
+      "kind": "research",
+      "cve": "CVE-2026-142748",
+      "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+      "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9…",
+      "severity": "",
+      "score": null,
+      "source": "Rapid7",
+      "tags": [
+        "RESEARCH"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+      "published": "2026-12-09T10:44:57+00:00"
+    },
+    {
+      "id": "443317c9331260d5",
+      "kind": "cve",
+      "cve": "CVE-2026-148486",
+      "title": "CVE-2026-148486",
+      "summary": "The CI-T10 Auto-Tracking PTZ Conferencing Camera developed by AREC has an Initialization of a Resource with an Insecure Default vulnerability. An unauthenticated remote attacker can read and modify system settings, and reboot the system.",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148486",
+      "published": "2026-12-09T09:18:18.583000+00:00"
+    },
+    {
+      "id": "d4b74cdf217ab8aa",
+      "kind": "cve",
+      "cve": "CVE-2026-147430",
+      "title": "CVE-2026-147430",
+      "summary": "Netty's HTTP/3-to-HTTP/1 conversion in `netty-codec-http3` maps the HTTP/3 `:authority` pseudo-header directly to an HTTP/1 `Host` header without validating it. For `http` and `https` requests, RFC 9114 forbids userinfo in `:authority`, and…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147430",
+      "published": "2026-12-09T09:18:17.563000+00:00"
+    },
+    {
+      "id": "edd6986346abcc71",
+      "kind": "cve",
+      "cve": "CVE-2026-147425",
+      "title": "CVE-2026-147425",
+      "summary": "Netty's MQTT codec trusts the attacker-declared Remaining Length of an inbound `SUBACK` or `UNSUBACK` packet. `MqttDecoder.decodeSubackPayload()` and `MqttDecoder.decodeUnsubAckPayload()` pass the value derived from it (`bytesRemainingInVar…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147425",
+      "published": "2026-12-09T09:18:17.313000+00:00"
+    },
+    {
+      "id": "895a846cd91c5160",
+      "kind": "cve",
+      "cve": "CVE-2026-147411",
+      "title": "CVE-2026-147411",
+      "summary": "Netty's STOMP codec (netty-codec-stomp) is vulnerable to denial of service through excessive CPU consumption during repeated STOMP header parsing. A remote peer can send crafted STOMP frames such that the time spent parsing headers on the d…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147411",
+      "published": "2026-12-09T09:18:16.023000+00:00"
+    },
+    {
+      "id": "16178ed565f391de",
+      "kind": "cve",
+      "cve": "CVE-2026-147406",
+      "title": "CVE-2026-147406",
+      "summary": "Netty's kqueue native transport does not detect a TCP connection reset (RST) that arrives after the remote peer has half-closed the connection. When a channel has `ALLOW_HALF_CLOSURE` enabled, receiving a FIN causes the transport to shut do…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147406",
+      "published": "2026-12-09T09:18:15.747000+00:00"
+    },
+    {
+      "id": "9754cdb5c241d8f6",
+      "kind": "cve",
+      "cve": "CVE-2026-148140",
+      "title": "CVE-2026-148140",
+      "summary": "The HiPKI Local Sign Server of HiCOS PKI Smart Card developed by Chunghwa Telecom has an OS Command Injection vulnerability. Unauthenticated remote attackers can lure victims into visiting a malicious webpage to inject arbitrary OS commands…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148140",
+      "published": "2026-12-09T07:23:40.783000+00:00"
+    },
+    {
+      "id": "d3cca4f4c814f5d7",
+      "kind": "cve",
+      "cve": "CVE-2026-147846",
+      "title": "CVE-2026-147846",
+      "summary": "Wiredoor before 1.8.2 contains a mass assignment vulnerability that allows attackers holding any node personal access token to overwrite other nodes' services by supplying an id field to POST /api/cli/expose/http or /api/cli/expose/tcp. Att…",
+      "severity": "HIGH",
+      "score": 8.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147846",
+      "published": "2026-12-09T07:22:48.117000+00:00"
+    },
+    {
+      "id": "a80c89ef73adf900",
+      "kind": "cve",
+      "cve": "CVE-2026-147845",
+      "title": "CVE-2026-147845",
+      "summary": "Horde Imap_Client before 3.3.4 contains an IMAP command injection vulnerability that allows attackers to inject commands by embedding CR, LF, or NUL characters in quoted strings. Attackers controlling search criteria or received message hea…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147845",
+      "published": "2026-12-09T07:22:47.867000+00:00"
+    },
+    {
+      "id": "3f8686c1ca166a7a",
+      "kind": "cve",
+      "cve": "CVE-2026-147843",
+      "title": "CVE-2026-147843",
+      "summary": "Horde IMP before 7.2.2 contains a cross-site request forgery vulnerability in IMP_Basic_Search::_init() that allows remote attackers to run and save mailbox searches by sending GET requests with the criteria_form parameter lacking session t…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147843",
+      "published": "2026-12-09T07:22:47.377000+00:00"
+    },
+    {
+      "id": "663b120e1c017df6",
+      "kind": "cve",
+      "cve": "CVE-2026-147680",
+      "title": "CVE-2026-147680",
+      "summary": "LiteLLM proxy from 1.63.2 before 1.103.0 adds deployments built from client-supplied api_key, api_base, or base_url to the router's shared deployment list. Authenticated attackers can redirect other users' traffic to attacker-controlled ser…",
+      "severity": "HIGH",
+      "score": 8.4,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
+      "published": "2026-12-09T07:22:43.697000+00:00"
+    },
+    {
+      "id": "f817c457f82c37af",
+      "kind": "cve",
+      "cve": "CVE-2026-147671",
+      "title": "CVE-2026-147671",
+      "summary": "Kerberos.io Agent before 3.14.4 contains a missing authentication vulnerability in the /ws WebSocket endpoint that allows unauthenticated attackers to access the live camera stream. Attackers can send a stream-sd message, directly or cross-…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147671",
+      "published": "2026-12-09T07:22:41.627000+00:00"
+    },
+    {
+      "id": "6c11f225b73465ac",
+      "kind": "cve",
+      "cve": "CVE-2026-147668",
+      "title": "CVE-2026-147668",
+      "summary": "imgproxy from 4.0.0 before 4.0.21 contains a reachable assertion in the BMP decoder that lets unauthenticated attackers abort the process with a crafted bottom-up BMP. Attackers can supply a 54-byte BMP taller than 1,000,000 rows, which mak…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147668",
+      "published": "2026-12-09T07:22:40.933000+00:00"
+    },
+    {
+      "id": "b9cbd0ab4b27e91f",
+      "kind": "cve",
+      "cve": "CVE-2026-147661",
+      "title": "CVE-2026-147661",
+      "summary": "hickory-proto (Hickory DNS) before 0.26.4 pre-allocates the query vector during message decoding using the QDCOUNT value from the incoming message header as-is, without validating it against the actual message content. Remote attackers can…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147661",
+      "published": "2026-12-09T07:22:39.483000+00:00"
+    },
+    {
+      "id": "432db3398d08e5ea",
+      "kind": "cve",
+      "cve": "CVE-2026-147657",
+      "title": "CVE-2026-147657",
+      "summary": "The DNSSEC verifier in the hickory-net crate of Hickory DNS before 0.26.4 accepts negative responses for queries in signed zones when every authority-section record validates as insecure, without checking that those records relate to the qu…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147657",
+      "published": "2026-12-09T07:22:38.533000+00:00"
+    },
+    {
+      "id": "93dab88f3393b2b9",
+      "kind": "cve",
+      "cve": "CVE-2026-147654",
+      "title": "CVE-2026-147654",
+      "summary": "Froxlor before 2.3.17 contains a race condition in FileDir::mkDirWithCorrectOwnership() that allows customers to redirect a root recursive chown by swapping their subdomain documentroot. Attackers can toggle the path between a directory and…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147654",
+      "published": "2026-12-09T07:22:37.803000+00:00"
+    },
+    {
+      "id": "ddbf25e49fdecb21",
+      "kind": "cve",
+      "cve": "CVE-2026-147652",
+      "title": "CVE-2026-147652",
+      "summary": "Froxlor 2.2.0 before 2.3.17 contains a PHP code injection vulnerability in its installer, which writes the MySQL password unvalidated into a fixed EOT nowdoc in lib/userdata.inc.php. Unauthenticated attackers can submit a crafted password v…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147652",
+      "published": "2026-12-09T07:22:37.357000+00:00"
+    },
+    {
+      "id": "d5dccaba73e918dc",
+      "kind": "cve",
+      "cve": "CVE-2026-147640",
+      "title": "CVE-2026-147640",
+      "summary": "Traefik from 3.0.0 before 3.7.20 contains an unbounded memory consumption vulnerability in the Compress middleware's Brotli writer, which holds megabytes of state per in-flight response. Unauthenticated attackers can send Accept-Encoding: b…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147640",
+      "published": "2026-12-09T07:22:34.377000+00:00"
+    },
+    {
+      "id": "3ad6f11092886b9c",
+      "kind": "cve",
+      "cve": "CVE-2026-147543",
+      "title": "CVE-2026-147543",
+      "summary": "A flaw has been found in drylikov SupaNext CMS up to 74170af31eee24700232de9bc67ca5b6a398abb5. This affects an unknown function of the component Supabase Data Access Handler. This manipulation causes missing authorization. The attack may be…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147543",
+      "published": "2026-12-09T07:22:23.860000+00:00"
+    },
+    {
+      "id": "f63c929d8179263b",
+      "kind": "cve",
+      "cve": "CVE-2026-147537",
+      "title": "CVE-2026-147537",
+      "summary": "A security flaw has been discovered in AnQiCMS up to 3.8.4. This issue affects some unknown processing of the file /search. Performing a manipulation of the argument q results in sql injection. It is possible to initiate the attack remotely…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147537",
+      "published": "2026-12-09T07:22:22.593000+00:00"
+    },
+    {
+      "id": "6784ed5f44ffe9a0",
+      "kind": "cve",
+      "cve": "CVE-2026-147482",
+      "title": "CVE-2026-147482",
+      "summary": "A security vulnerability has been detected in ABUS Secvest up to 3.01.31. Affected is an unknown function of the component Integrated Web Server. The manipulation leads to stack-based buffer overflow. The attack may be initiated remotely. T…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147482",
+      "published": "2026-12-09T07:22:20.633000+00:00"
+    },
+    {
+      "id": "e7a9d36e97b4c592",
+      "kind": "cve",
+      "cve": "CVE-2025-71481",
+      "title": "CVE-2025-71481",
+      "summary": "Shinobi before commit faf94ed6 contains an authentication bypass vulnerability in s.superAuth and superUserAuth that accepts the stored superuser password hash from super.json as a valid password. Attackers who obtain the hash, such as by r…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71481",
+      "published": "2026-12-09T07:19:06.533000+00:00"
+    },
     {
       "id": "6348a63569da729d",
       "kind": "research",
@@ -122,6 +1635,125 @@
       "published": "2026-12-09T00:42:14+00:00"
     },
     {
+      "id": "bf4bd3314548c65a",
+      "kind": "cve",
+      "cve": "CVE-2026-23871",
+      "title": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "5a6c0ee891dc3f88",
+      "kind": "cve",
+      "cve": "CVE-2026-52910",
+      "title": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corrupt…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "Linux",
+      "product": "Kernel",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "65c6404b64b0a484",
+      "kind": "cve",
+      "cve": "CVE-2026-142748",
+      "title": "Microsoft .NET Framework Code Injection Vulnerability",
+      "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affecte…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "998d5d87ab0e63e4",
+      "kind": "cve",
+      "cve": "CVE-2026-145717",
+      "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "974b55ac3b65ccc0",
+      "kind": "cve",
+      "cve": "CVE-2026-144435",
+      "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "summary": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrativ…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "36cee3d053b0218d",
+      "kind": "cve",
+      "cve": "CVE-2026-131530",
+      "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "id": "753702e30379806c",
+      "kind": "cve",
+      "cve": "CVE-2026-140210",
+      "title": "CVE-2026-140210",
+      "summary": "Acrobat Reader is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain limited read access and modify data. Exploitation of this i…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140210",
+      "published": "2026-12-08T23:18:28.237000+00:00"
+    },
+    {
       "id": "612355448fc43bfc",
       "kind": "cve",
       "cve": "CVE-2026-132874",
@@ -137,6 +1769,74 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132874",
       "published": "2026-12-08T23:18:20.900000+00:00"
+    },
+    {
+      "id": "86b63cdec8afd0cd",
+      "kind": "cve",
+      "cve": "CVE-2026-132869",
+      "title": "CVE-2026-132869",
+      "summary": "Adobe Experience Manager Forms JEE is affected by an Incorrect Authorization vulnerability that could result in a security feature bypass. A low-privileged attacker could exploit this vulnerability to gain unauthorized read and write access…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132869",
+      "published": "2026-12-08T23:18:20.300000+00:00"
+    },
+    {
+      "id": "1afade5bbce561df",
+      "kind": "cve",
+      "cve": "CVE-2026-132868",
+      "title": "CVE-2026-132868",
+      "summary": "Adobe Experience Manager Forms JEE is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132868",
+      "published": "2026-12-08T23:18:20.130000+00:00"
+    },
+    {
+      "id": "328603021717e23d",
+      "kind": "cve",
+      "cve": "CVE-2026-127033",
+      "title": "CVE-2026-127033",
+      "summary": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to gain unauthorized read access to files and mo…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127033",
+      "published": "2026-12-08T23:18:19.583000+00:00"
+    },
+    {
+      "id": "8269a81fc72bccdb",
+      "kind": "cve",
+      "cve": "CVE-2026-122376",
+      "title": "CVE-2026-122376",
+      "summary": "Adobe Experience Manager Forms JEE is affected by a Cross-Site Request Forgery (CSRF) vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to gain unauthorized read access to files and mo…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122376",
+      "published": "2026-12-08T23:17:44.097000+00:00"
     },
     {
       "id": "7b2ff2109bf270ed",
@@ -171,57 +1871,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147360",
       "published": "2026-12-08T22:19:37.217000+00:00"
-    },
-    {
-      "id": "19adeceb3b0a2ef6",
-      "kind": "cve",
-      "cve": "CVE-2026-147358",
-      "title": "CVE-2026-147358",
-      "summary": "A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file /goform/formiNICbasic of the component POST Request Handler. The manipulation of the argument pskValue leads to s…",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147358",
-      "published": "2026-12-08T22:19:36.697000+00:00"
-    },
-    {
-      "id": "85bcd6dcab451cca",
-      "kind": "cve",
-      "cve": "CVE-2026-141475",
-      "title": "CVE-2026-141475",
-      "summary": "Dreamweaver Desktop is affected by an Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker cou…",
-      "severity": "CRITICAL",
-      "score": 9.3,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141475",
-      "published": "2026-12-08T22:19:25.983000+00:00"
-    },
-    {
-      "id": "93b0db2f879bf0ea",
-      "kind": "cve",
-      "cve": "CVE-2026-141165",
-      "title": "CVE-2026-141165",
-      "summary": "Dreamweaver Desktop is affected by an OS Command Injection vulnerability that could result in arbitrary code execution. An attacker could exploit this vulnerability over the network. Exploitation of this issue requires user interaction. Sco…",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141165",
-      "published": "2026-12-08T22:19:24.733000+00:00"
     },
     {
       "id": "74a8f1234f8d7c85",
@@ -275,38 +1924,55 @@
       "published": "2026-12-08T21:22:19.417000+00:00"
     },
     {
-      "id": "d5bc8b154d89dea5",
+      "id": "2d2b0045292c7f11",
       "kind": "cve",
-      "cve": "CVE-2026-141501",
-      "title": "CVE-2026-141501",
-      "summary": "Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit thi…",
-      "severity": "CRITICAL",
-      "score": 9.9,
+      "cve": "CVE-2026-147354",
+      "title": "CVE-2026-147354",
+      "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function get_user_from_headers of the file packages/dbgpt-serve/src/dbgpt_serve/utils/auth.py of the component Agent API. This manipula…",
+      "severity": "HIGH",
+      "score": 7.3,
       "source": "NVD",
       "tags": [
         "NVD"
       ],
       "vendor": "",
       "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141501",
-      "published": "2026-12-08T20:18:06.177000+00:00"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147354",
+      "published": "2026-12-08T20:18:33.790000+00:00"
     },
     {
-      "id": "84d5bcfa75e65159",
+      "id": "609b3de8e16c26bf",
       "kind": "cve",
-      "cve": "CVE-2026-141500",
-      "title": "CVE-2026-141500",
-      "summary": "Adobe Experience Manager is affected by an Improper Restriction of XML External Entity Reference ('XXE') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerab…",
-      "severity": "CRITICAL",
-      "score": 9.0,
+      "cve": "CVE-2026-147588",
+      "title": "CVE-2026-147588",
+      "summary": "Erugo before 0.4.0 contains a server-side template injection vulnerability in EmailTemplatesController::updateTemplate that allows authenticated administrators to inject Twig code into email template fields. Attackers can trigger rendering…",
+      "severity": "HIGH",
+      "score": 7.2,
       "source": "NVD",
       "tags": [
         "NVD"
       ],
       "vendor": "",
       "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141500",
-      "published": "2026-12-08T20:18:06+00:00"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147588",
+      "published": "2026-12-08T19:18:51.180000+00:00"
+    },
+    {
+      "id": "26e2630df35b0d26",
+      "kind": "cve",
+      "cve": "CVE-2026-147585",
+      "title": "CVE-2026-147585",
+      "summary": "JaVers javers-persistence-redis 7.8.0 contains a deserialization of untrusted data vulnerability in JaversRedisRepository.getHeadId() that passes the raw jv_head_id Redis key value to SerializationUtils.deserialize() without a type allow-li…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147585",
+      "published": "2026-12-08T19:18:50.610000+00:00"
     },
     {
       "id": "19e661a2d5b291f0",
@@ -326,6 +1992,125 @@
       "published": "2026-12-08T18:24:18.313000+00:00"
     },
     {
+      "id": "777193b61d156ce0",
+      "kind": "cve",
+      "cve": "CVE-2026-145707",
+      "title": "CVE-2026-145707",
+      "summary": "Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145707",
+      "published": "2026-12-08T18:24:07.440000+00:00"
+    },
+    {
+      "id": "19b8cf56d1012d6e",
+      "kind": "cve",
+      "cve": "CVE-2026-145706",
+      "title": "CVE-2026-145706",
+      "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145706",
+      "published": "2026-12-08T18:24:07.253000+00:00"
+    },
+    {
+      "id": "b12bab1656c62cdd",
+      "kind": "cve",
+      "cve": "CVE-2026-145705",
+      "title": "CVE-2026-145705",
+      "summary": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+      "published": "2026-12-08T18:24:07.037000+00:00"
+    },
+    {
+      "id": "a11f62cef4e27c58",
+      "kind": "cve",
+      "cve": "CVE-2026-145704",
+      "title": "CVE-2026-145704",
+      "summary": "Improper link resolution before file access ('link following') in Winlogon allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145704",
+      "published": "2026-12-08T18:24:06.803000+00:00"
+    },
+    {
+      "id": "8b2e613b7c379c2b",
+      "kind": "cve",
+      "cve": "CVE-2026-145703",
+      "title": "CVE-2026-145703",
+      "summary": "Improper link resolution before file access ('link following') in Content Delivery Manager allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145703",
+      "published": "2026-12-08T18:24:05.410000+00:00"
+    },
+    {
+      "id": "f798c8e73cbc8b66",
+      "kind": "cve",
+      "cve": "CVE-2026-145702",
+      "title": "CVE-2026-145702",
+      "summary": "Time-of-check time-of-use (toctou) race condition in Windows Storage allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145702",
+      "published": "2026-12-08T18:24:05.170000+00:00"
+    },
+    {
+      "id": "426e95a9769bf718",
+      "kind": "cve",
+      "cve": "CVE-2026-145701",
+      "title": "CVE-2026-145701",
+      "summary": "Double free in Windows Network Connectivity Assistant Service allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145701",
+      "published": "2026-12-08T18:24:04.950000+00:00"
+    },
+    {
       "id": "90772af5650508c8",
       "kind": "cve",
       "cve": "CVE-2026-145700",
@@ -343,147 +2128,11 @@
       "published": "2026-12-08T18:24:04.760000+00:00"
     },
     {
-      "id": "d30bf6fec2b8dfe9",
+      "id": "a27d2b8b9ffbec8f",
       "kind": "cve",
-      "cve": "CVE-2026-132573",
-      "title": "CVE-2026-132573",
-      "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-      "severity": "CRITICAL",
-      "score": 9.3,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573",
-      "published": "2026-12-08T18:22:04.710000+00:00"
-    },
-    {
-      "id": "7ae7081bdde049e7",
-      "kind": "cve",
-      "cve": "CVE-2026-128173",
-      "title": "CVE-2026-128173",
-      "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128173",
-      "published": "2026-12-08T18:20:59.810000+00:00"
-    },
-    {
-      "id": "6e250ccca423e157",
-      "kind": "cve",
-      "cve": "CVE-2026-122779",
-      "title": "CVE-2026-122779",
-      "summary": "Use after free in Windows Assigned Access allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122779",
-      "published": "2026-12-08T18:19:35.737000+00:00"
-    },
-    {
-      "id": "916219ecac68ba36",
-      "kind": "cve",
-      "cve": "CVE-2026-122777",
-      "title": "CVE-2026-122777",
-      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows DHCP Server allows an unauthorized attacker to execute code over an adjacent network.",
-      "severity": "HIGH",
-      "score": 7.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122777",
-      "published": "2026-12-08T18:19:35.530000+00:00"
-    },
-    {
-      "id": "20f00c9fe751f8a6",
-      "kind": "cve",
-      "cve": "CVE-2026-122772",
-      "title": "CVE-2026-122772",
-      "summary": "Heap-based buffer overflow in Telnet Client allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122772",
-      "published": "2026-12-08T18:19:34.863000+00:00"
-    },
-    {
-      "id": "a4aed322b5e00561",
-      "kind": "cve",
-      "cve": "CVE-2026-122771",
-      "title": "CVE-2026-122771",
-      "summary": "Untrusted pointer dereference in Windows DHCP Client allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122771",
-      "published": "2026-12-08T18:19:34.633000+00:00"
-    },
-    {
-      "id": "7bd01c093575c7cb",
-      "kind": "cve",
-      "cve": "CVE-2026-122770",
-      "title": "CVE-2026-122770",
-      "summary": "Use after free in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122770",
-      "published": "2026-12-08T18:19:34.400000+00:00"
-    },
-    {
-      "id": "d89b781f038d0666",
-      "kind": "cve",
-      "cve": "CVE-2026-122769",
-      "title": "CVE-2026-122769",
-      "summary": "Heap-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122769",
-      "published": "2026-12-08T18:19:34.147000+00:00"
-    },
-    {
-      "id": "f18ea45ba9e6e767",
-      "kind": "cve",
-      "cve": "CVE-2026-122767",
-      "title": "CVE-2026-122767",
-      "summary": "Improper link resolution before file access ('link following') in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+      "cve": "CVE-2026-142657",
+      "title": "CVE-2026-142657",
+      "summary": "Improper control of generation of code ('code injection') in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally.",
       "severity": "HIGH",
       "score": 8.8,
       "source": "NVD",
@@ -492,15 +2141,49 @@
       ],
       "vendor": "",
       "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122767",
-      "published": "2026-12-08T18:19:33.707000+00:00"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142657",
+      "published": "2026-12-08T18:23:19.353000+00:00"
     },
     {
-      "id": "40188dabad05f71f",
+      "id": "b34fcff1d307c4c4",
       "kind": "cve",
-      "cve": "CVE-2026-122762",
-      "title": "CVE-2026-122762",
-      "summary": "Use after free in Windows Registry allows an authorized attacker to elevate privileges locally.",
+      "cve": "CVE-2026-141674",
+      "title": "CVE-2026-141674",
+      "summary": "Improper isolation or compartmentalization in Microsoft PowerShell allows an authorized attacker to bypass a security feature locally.",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141674",
+      "published": "2026-12-08T18:23:19.187000+00:00"
+    },
+    {
+      "id": "052df00bce32b0a8",
+      "kind": "cve",
+      "cve": "CVE-2026-139932",
+      "title": "CVE-2026-139932",
+      "summary": "Incomplete comparison with missing factors in Visual Studio Code allows an unauthorized attacker to bypass a security feature over a network.",
+      "severity": "HIGH",
+      "score": 8.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139932",
+      "published": "2026-12-08T18:23:11.120000+00:00"
+    },
+    {
+      "id": "04db7c6dffcfa0ad",
+      "kind": "cve",
+      "cve": "CVE-2026-139930",
+      "title": "CVE-2026-139930",
+      "summary": "Incorrect authorization in Visual Studio Code allows an unauthorized attacker to bypass a security feature locally.",
       "severity": "HIGH",
       "score": 7.0,
       "source": "NVD",
@@ -509,8 +2192,195 @@
       ],
       "vendor": "",
       "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122762",
-      "published": "2026-12-08T18:19:32.777000+00:00"
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139930",
+      "published": "2026-12-08T18:23:10.797000+00:00"
+    },
+    {
+      "id": "4d03e125f679a8bb",
+      "kind": "cve",
+      "cve": "CVE-2026-134114",
+      "title": "CVE-2026-134114",
+      "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134114",
+      "published": "2026-12-08T18:22:21.577000+00:00"
+    },
+    {
+      "id": "5f707ccc52b6db84",
+      "kind": "cve",
+      "cve": "CVE-2026-133284",
+      "title": "CVE-2026-133284",
+      "summary": "Improper check for certificate revocation in .NET allows an unauthorized attacker to bypass a security feature over a network.",
+      "severity": "HIGH",
+      "score": 7.4,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133284",
+      "published": "2026-12-08T18:22:07.360000+00:00"
+    },
+    {
+      "id": "7a634b600022e130",
+      "kind": "cve",
+      "cve": "CVE-2026-130218",
+      "title": "CVE-2026-130218",
+      "summary": "Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to disclose information over a network.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130218",
+      "published": "2026-12-08T18:21:43.610000+00:00"
+    },
+    {
+      "id": "610705915558332c",
+      "kind": "cve",
+      "cve": "CVE-2026-130145",
+      "title": "CVE-2026-130145",
+      "summary": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130145",
+      "published": "2026-12-08T18:21:24.857000+00:00"
+    },
+    {
+      "id": "1445039917d8e67b",
+      "kind": "cve",
+      "cve": "CVE-2026-130141",
+      "title": "CVE-2026-130141",
+      "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130141",
+      "published": "2026-12-08T18:21:24.133000+00:00"
+    },
+    {
+      "id": "5ce41cf9d147f329",
+      "kind": "cve",
+      "cve": "CVE-2026-129197",
+      "title": "CVE-2026-129197",
+      "summary": "No cwe for this issue in Windows Hyper-V allows an authorized attacker to execute code locally.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129197",
+      "published": "2026-12-08T18:21:12.233000+00:00"
+    },
+    {
+      "id": "d8c0a081c6049cb2",
+      "kind": "cve",
+      "cve": "CVE-2026-128183",
+      "title": "CVE-2026-128183",
+      "summary": "Improper authorization in Windows IIS allows an authorized attacker to perform tampering over a network.",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128183",
+      "published": "2026-12-08T18:21:01.090000+00:00"
+    },
+    {
+      "id": "f1451887247ffed3",
+      "kind": "cve",
+      "cve": "CVE-2026-128171",
+      "title": "CVE-2026-128171",
+      "summary": "Use after free in Windows Cloud Files Mini Filter Driver allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128171",
+      "published": "2026-12-08T18:20:59.607000+00:00"
+    },
+    {
+      "id": "1a898f4cb7528721",
+      "kind": "cve",
+      "cve": "CVE-2026-128164",
+      "title": "CVE-2026-128164",
+      "summary": "Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128164",
+      "published": "2026-12-08T18:20:58.773000+00:00"
+    },
+    {
+      "id": "c9622db89b74c4ca",
+      "kind": "cve",
+      "cve": "CVE-2026-128160",
+      "title": "CVE-2026-128160",
+      "summary": "Incorrect authorization in Windows Remote Assistance allows an authorized attacker to bypass a security feature over a network.",
+      "severity": "HIGH",
+      "score": 8.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128160",
+      "published": "2026-12-08T18:20:58.317000+00:00"
+    },
+    {
+      "id": "f3d872e49cc8f71b",
+      "kind": "cve",
+      "cve": "CVE-2026-122798",
+      "title": "CVE-2026-122798",
+      "summary": "No cwe for this issue in Windows Biometric Service allows an authorized attacker to elevate privileges locally.",
+      "severity": "HIGH",
+      "score": 7.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122798",
+      "published": "2026-12-08T18:19:37.900000+00:00"
     },
     {
       "id": "b37e140b08f057aa",
@@ -530,40 +2400,6 @@
       "published": "2026-12-08T18:19:32.060000+00:00"
     },
     {
-      "id": "b777d4983f4680bb",
-      "kind": "cve",
-      "cve": "CVE-2026-122754",
-      "title": "CVE-2026-122754",
-      "summary": "Out-of-bounds read in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122754",
-      "published": "2026-12-08T18:19:31.833000+00:00"
-    },
-    {
-      "id": "81baac6604db9b28",
-      "kind": "cve",
-      "cve": "CVE-2026-122745",
-      "title": "CVE-2026-122745",
-      "summary": "Improper input validation in Windows Shell allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122745",
-      "published": "2026-12-08T18:19:30.527000+00:00"
-    },
-    {
       "id": "807580ab1317deef",
       "kind": "cve",
       "cve": "CVE-2026-122744",
@@ -579,1247 +2415,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122744",
       "published": "2026-12-08T18:19:30.330000+00:00"
-    },
-    {
-      "id": "a75666879cd00d7c",
-      "kind": "cve",
-      "cve": "CVE-2026-122743",
-      "title": "CVE-2026-122743",
-      "summary": "Use after free in Windows Group Policy allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122743",
-      "published": "2026-12-08T18:19:30.097000+00:00"
-    },
-    {
-      "id": "9920ce2ae9370db4",
-      "kind": "cve",
-      "cve": "CVE-2026-122742",
-      "title": "CVE-2026-122742",
-      "summary": "Heap-based buffer overflow in Windows CoreShell allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122742",
-      "published": "2026-12-08T18:19:29.837000+00:00"
-    },
-    {
-      "id": "c2d5ec71059f1bb5",
-      "kind": "cve",
-      "cve": "CVE-2026-122739",
-      "title": "CVE-2026-122739",
-      "summary": "Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122739",
-      "published": "2026-12-08T18:19:29.590000+00:00"
-    },
-    {
-      "id": "d6901ff147bad2bc",
-      "kind": "cve",
-      "cve": "CVE-2026-122738",
-      "title": "CVE-2026-122738",
-      "summary": "Heap-based buffer overflow in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122738",
-      "published": "2026-12-08T18:19:29.370000+00:00"
-    },
-    {
-      "id": "fcdfb7b4898ad5bc",
-      "kind": "cve",
-      "cve": "CVE-2026-122737",
-      "title": "CVE-2026-122737",
-      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows User Manager Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122737",
-      "published": "2026-12-08T18:19:29.157000+00:00"
-    },
-    {
-      "id": "1262d05d40b99467",
-      "kind": "cve",
-      "cve": "CVE-2026-122732",
-      "title": "CVE-2026-122732",
-      "summary": "Relative path traversal in Visual Studio allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122732",
-      "published": "2026-12-08T18:19:28.703000+00:00"
-    },
-    {
-      "id": "03dff30c40da99e4",
-      "kind": "cve",
-      "cve": "CVE-2026-122725",
-      "title": "CVE-2026-122725",
-      "summary": "Use after free in Windows Installer allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122725",
-      "published": "2026-12-08T18:19:28.220000+00:00"
-    },
-    {
-      "id": "84e74416bb01e982",
-      "kind": "cve",
-      "cve": "CVE-2026-122722",
-      "title": "CVE-2026-122722",
-      "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122722",
-      "published": "2026-12-08T18:19:27.487000+00:00"
-    },
-    {
-      "id": "1cf2b54e2f53413a",
-      "kind": "cve",
-      "cve": "CVE-2026-122717",
-      "title": "CVE-2026-122717",
-      "summary": "Heap-based buffer overflow in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122717",
-      "published": "2026-12-08T18:19:27.273000+00:00"
-    },
-    {
-      "id": "e37667abb7bae303",
-      "kind": "cve",
-      "cve": "CVE-2026-122716",
-      "title": "CVE-2026-122716",
-      "summary": "Use after free in Microsoft Windows Search Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122716",
-      "published": "2026-12-08T18:19:27.043000+00:00"
-    },
-    {
-      "id": "37c92cd8990daacb",
-      "kind": "cve",
-      "cve": "CVE-2026-122714",
-      "title": "CVE-2026-122714",
-      "summary": "Untrusted pointer dereference in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122714",
-      "published": "2026-12-08T18:19:26.823000+00:00"
-    },
-    {
-      "id": "5c95f745dc8e7713",
-      "kind": "cve",
-      "cve": "CVE-2026-122713",
-      "title": "CVE-2026-122713",
-      "summary": "Improper authorization in Microsoft ActiveX Installer Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122713",
-      "published": "2026-12-08T18:19:26.580000+00:00"
-    },
-    {
-      "id": "7056bc5679805a05",
-      "kind": "cve",
-      "cve": "CVE-2026-122711",
-      "title": "CVE-2026-122711",
-      "summary": "Heap-based buffer overflow in Windows Win32K allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122711",
-      "published": "2026-12-08T18:19:26.313000+00:00"
-    },
-    {
-      "id": "3d27c160f7ea2e04",
-      "kind": "cve",
-      "cve": "CVE-2026-122709",
-      "title": "CVE-2026-122709",
-      "summary": "Use after free in Windows Media allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122709",
-      "published": "2026-12-08T18:19:26.090000+00:00"
-    },
-    {
-      "id": "31f69b5568821295",
-      "kind": "cve",
-      "cve": "CVE-2026-122706",
-      "title": "CVE-2026-122706",
-      "summary": "Heap-based buffer overflow in Windows Autopilot allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122706",
-      "published": "2026-12-08T18:19:25.883000+00:00"
-    },
-    {
-      "id": "8bc93426aee8560d",
-      "kind": "cve",
-      "cve": "CVE-2026-122705",
-      "title": "CVE-2026-122705",
-      "summary": "Integer overflow or wraparound in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122705",
-      "published": "2026-12-08T18:19:25.640000+00:00"
-    },
-    {
-      "id": "8ace575ad2b1ad2d",
-      "kind": "cve",
-      "cve": "CVE-2026-122704",
-      "title": "CVE-2026-122704",
-      "summary": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122704",
-      "published": "2026-12-08T18:19:25.393000+00:00"
-    },
-    {
-      "id": "4d5504c987f25e13",
-      "kind": "cve",
-      "cve": "CVE-2026-122696",
-      "title": "CVE-2026-122696",
-      "summary": "Heap-based buffer overflow in Windows Audio Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122696",
-      "published": "2026-12-08T18:19:25.163000+00:00"
-    },
-    {
-      "id": "f60859fa1eea1d79",
-      "kind": "cve",
-      "cve": "CVE-2026-122694",
-      "title": "CVE-2026-122694",
-      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122694",
-      "published": "2026-12-08T18:19:24.923000+00:00"
-    },
-    {
-      "id": "e04edd838e341e33",
-      "kind": "cve",
-      "cve": "CVE-2026-122690",
-      "title": "CVE-2026-122690",
-      "summary": "Heap-based buffer overflow in Windows PKU2U allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122690",
-      "published": "2026-12-08T18:19:24.430000+00:00"
-    },
-    {
-      "id": "7a60fd4ceb053e8b",
-      "kind": "cve",
-      "cve": "CVE-2026-122688",
-      "title": "CVE-2026-122688",
-      "summary": "Stack-based buffer overflow in Windows NTFS allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122688",
-      "published": "2026-12-08T18:19:23.897000+00:00"
-    },
-    {
-      "id": "525fab7b8634b3e3",
-      "kind": "cve",
-      "cve": "CVE-2026-122687",
-      "title": "CVE-2026-122687",
-      "summary": "Time-of-check time-of-use (toctou) race condition in Windows PowerShell allows an authorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122687",
-      "published": "2026-12-08T18:19:23.640000+00:00"
-    },
-    {
-      "id": "99397d10fe815aa1",
-      "kind": "cve",
-      "cve": "CVE-2026-122683",
-      "title": "CVE-2026-122683",
-      "summary": "Improper null termination in Windows COM+ Event System Service allows an authorized attacker to disclose information locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122683",
-      "published": "2026-12-08T18:19:23.180000+00:00"
-    },
-    {
-      "id": "66fd3bca170f555b",
-      "kind": "cve",
-      "cve": "CVE-2026-122682",
-      "title": "CVE-2026-122682",
-      "summary": "Use after free in Windows Web Platform Storage allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122682",
-      "published": "2026-12-08T18:19:22.930000+00:00"
-    },
-    {
-      "id": "2b71aee3ec1b0614",
-      "kind": "cve",
-      "cve": "CVE-2026-122677",
-      "title": "CVE-2026-122677",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122677",
-      "published": "2026-12-08T18:19:22.710000+00:00"
-    },
-    {
-      "id": "bd1b7d9cb6f1c976",
-      "kind": "cve",
-      "cve": "CVE-2026-122649",
-      "title": "CVE-2026-122649",
-      "summary": "Heap-based buffer overflow in Windows Wired AutoConfig Service allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122649",
-      "published": "2026-12-08T18:19:22.250000+00:00"
-    },
-    {
-      "id": "c56da8da3d5a44a3",
-      "kind": "cve",
-      "cve": "CVE-2026-122645",
-      "title": "CVE-2026-122645",
-      "summary": "Untrusted pointer dereference in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122645",
-      "published": "2026-12-08T18:19:22+00:00"
-    },
-    {
-      "id": "2fd73932369b080f",
-      "kind": "cve",
-      "cve": "CVE-2026-122643",
-      "title": "CVE-2026-122643",
-      "summary": "Improper link resolution before file access ('link following') in Windows Connected User Experiences and Telemetry allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122643",
-      "published": "2026-12-08T18:19:21.760000+00:00"
-    },
-    {
-      "id": "770c716bc36b74f7",
-      "kind": "cve",
-      "cve": "CVE-2026-122642",
-      "title": "CVE-2026-122642",
-      "summary": "Heap-based buffer overflow in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.3,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122642",
-      "published": "2026-12-08T18:19:21.520000+00:00"
-    },
-    {
-      "id": "413b5df9686503ca",
-      "kind": "cve",
-      "cve": "CVE-2026-122638",
-      "title": "CVE-2026-122638",
-      "summary": "Use after free in Windows PushToInstall Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122638",
-      "published": "2026-12-08T18:19:21.217000+00:00"
-    },
-    {
-      "id": "33b423e7ac01a603",
-      "kind": "cve",
-      "cve": "CVE-2026-122636",
-      "title": "CVE-2026-122636",
-      "summary": "Use of uninitialized resource in Windows DWM Core Library allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122636",
-      "published": "2026-12-08T18:19:20.743000+00:00"
-    },
-    {
-      "id": "2a80f32fb911c812",
-      "kind": "cve",
-      "cve": "CVE-2026-122632",
-      "title": "CVE-2026-122632",
-      "summary": "Improper authorization in Console Window Host allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 8.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122632",
-      "published": "2026-12-08T18:19:19.807000+00:00"
-    },
-    {
-      "id": "d399ec3cbdd01017",
-      "kind": "cve",
-      "cve": "CVE-2026-122630",
-      "title": "CVE-2026-122630",
-      "summary": "Use after free in Windows Remote Assistance allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122630",
-      "published": "2026-12-08T18:19:19.563000+00:00"
-    },
-    {
-      "id": "baf6499de9f4bcae",
-      "kind": "cve",
-      "cve": "CVE-2026-122626",
-      "title": "CVE-2026-122626",
-      "summary": "Use after free in Windows Wireless Networking allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122626",
-      "published": "2026-12-08T18:19:19.050000+00:00"
-    },
-    {
-      "id": "80c956a11ee74176",
-      "kind": "cve",
-      "cve": "CVE-2026-122622",
-      "title": "CVE-2026-122622",
-      "summary": "Use after free in Windows Cred SSProvider Protocol allows an authorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122622",
-      "published": "2026-12-08T18:19:18.583000+00:00"
-    },
-    {
-      "id": "6ca9cceadecbd19f",
-      "kind": "cve",
-      "cve": "CVE-2026-122618",
-      "title": "CVE-2026-122618",
-      "summary": "Improper privilege management in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122618",
-      "published": "2026-12-08T18:19:17.883000+00:00"
-    },
-    {
-      "id": "8e74c34d46dd7a8c",
-      "kind": "cve",
-      "cve": "CVE-2026-122616",
-      "title": "CVE-2026-122616",
-      "summary": "Heap-based buffer overflow in Windows USB Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122616",
-      "published": "2026-12-08T18:19:17.433000+00:00"
-    },
-    {
-      "id": "52c3001a30df10af",
-      "kind": "cve",
-      "cve": "CVE-2026-122615",
-      "title": "CVE-2026-122615",
-      "summary": "Use after free in Windows Portable Device File System Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122615",
-      "published": "2026-12-08T18:19:17.167000+00:00"
-    },
-    {
-      "id": "b8a6dec05701462d",
-      "kind": "cve",
-      "cve": "CVE-2026-122614",
-      "title": "CVE-2026-122614",
-      "summary": "Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122614",
-      "published": "2026-12-08T18:19:16.920000+00:00"
-    },
-    {
-      "id": "059c625536d863ef",
-      "kind": "cve",
-      "cve": "CVE-2026-122613",
-      "title": "CVE-2026-122613",
-      "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122613",
-      "published": "2026-12-08T18:19:16.690000+00:00"
-    },
-    {
-      "id": "fa40757110dbb6f5",
-      "kind": "cve",
-      "cve": "CVE-2026-122612",
-      "title": "CVE-2026-122612",
-      "summary": "Heap-based buffer overflow in Windows Remote Desktop Licensing Service allows an authorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122612",
-      "published": "2026-12-08T18:19:16.480000+00:00"
-    },
-    {
-      "id": "85e5e734e987c862",
-      "kind": "cve",
-      "cve": "CVE-2026-122600",
-      "title": "CVE-2026-122600",
-      "summary": "Untrusted pointer dereference in Internet Explorer allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122600",
-      "published": "2026-12-08T18:19:16.233000+00:00"
-    },
-    {
-      "id": "b0cb21990a0f3271",
-      "kind": "cve",
-      "cve": "CVE-2026-122599",
-      "title": "CVE-2026-122599",
-      "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122599",
-      "published": "2026-12-08T18:19:16.007000+00:00"
-    },
-    {
-      "id": "fe4edec85e47c99d",
-      "kind": "cve",
-      "cve": "CVE-2026-122597",
-      "title": "CVE-2026-122597",
-      "summary": "Off-by-one error in Internet Explorer allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122597",
-      "published": "2026-12-08T18:19:15.760000+00:00"
-    },
-    {
-      "id": "3ff1959e8d8f3086",
-      "kind": "cve",
-      "cve": "CVE-2026-122594",
-      "title": "CVE-2026-122594",
-      "summary": "Stack-based buffer overflow in Windows Event Logging Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122594",
-      "published": "2026-12-08T18:19:15.297000+00:00"
-    },
-    {
-      "id": "b803c211ca267966",
-      "kind": "cve",
-      "cve": "CVE-2026-122591",
-      "title": "CVE-2026-122591",
-      "summary": "Use after free in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122591",
-      "published": "2026-12-08T18:19:14.817000+00:00"
-    },
-    {
-      "id": "443e66282c5f34bd",
-      "kind": "cve",
-      "cve": "CVE-2026-122590",
-      "title": "CVE-2026-122590",
-      "summary": "Use after free in Winlogon allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122590",
-      "published": "2026-12-08T18:19:14.577000+00:00"
-    },
-    {
-      "id": "6796e3584910df22",
-      "kind": "cve",
-      "cve": "CVE-2026-122589",
-      "title": "CVE-2026-122589",
-      "summary": "Heap-based buffer overflow in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122589",
-      "published": "2026-12-08T18:19:14.340000+00:00"
-    },
-    {
-      "id": "7de9225e8ba507c2",
-      "kind": "cve",
-      "cve": "CVE-2026-122588",
-      "title": "CVE-2026-122588",
-      "summary": "Use after free in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122588",
-      "published": "2026-12-08T18:19:14.120000+00:00"
-    },
-    {
-      "id": "b33f52b55c25df8e",
-      "kind": "cve",
-      "cve": "CVE-2026-122585",
-      "title": "CVE-2026-122585",
-      "summary": "Use after free in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122585",
-      "published": "2026-12-08T18:19:13.657000+00:00"
-    },
-    {
-      "id": "13d7c3bf78454830",
-      "kind": "cve",
-      "cve": "CVE-2026-122580",
-      "title": "CVE-2026-122580",
-      "summary": "Heap-based buffer overflow in Windows GDI allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122580",
-      "published": "2026-12-08T18:19:12.990000+00:00"
-    },
-    {
-      "id": "202fb0c784e7867d",
-      "kind": "cve",
-      "cve": "CVE-2026-122577",
-      "title": "CVE-2026-122577",
-      "summary": "Use after free in Windows Services and Controller App allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122577",
-      "published": "2026-12-08T18:19:12.533000+00:00"
-    },
-    {
-      "id": "c3177d9e760ef98e",
-      "kind": "cve",
-      "cve": "CVE-2026-122573",
-      "title": "CVE-2026-122573",
-      "summary": "Heap-based buffer overflow in Windows Imaging Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122573",
-      "published": "2026-12-08T18:19:12.290000+00:00"
-    },
-    {
-      "id": "054e5f6aaed1d5c0",
-      "kind": "cve",
-      "cve": "CVE-2026-122572",
-      "title": "CVE-2026-122572",
-      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows GDI allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122572",
-      "published": "2026-12-08T18:19:12.023000+00:00"
-    },
-    {
-      "id": "4d49116dfbbd1b8d",
-      "kind": "cve",
-      "cve": "CVE-2026-122566",
-      "title": "CVE-2026-122566",
-      "summary": "Heap-based buffer overflow in Windows exFAT File System allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122566",
-      "published": "2026-12-08T18:19:11.783000+00:00"
-    },
-    {
-      "id": "ae7667b2697acbb4",
-      "kind": "cve",
-      "cve": "CVE-2026-122563",
-      "title": "CVE-2026-122563",
-      "summary": "Use after free in Windows MultiPoint Services allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122563",
-      "published": "2026-12-08T18:19:11.537000+00:00"
-    },
-    {
-      "id": "2794588daa98fbef",
-      "kind": "cve",
-      "cve": "CVE-2026-122560",
-      "title": "CVE-2026-122560",
-      "summary": "Use after free in Windows Host Guardian Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122560",
-      "published": "2026-12-08T18:19:11.097000+00:00"
-    },
-    {
-      "id": "230eb1b3c34e5732",
-      "kind": "cve",
-      "cve": "CVE-2026-122555",
-      "title": "CVE-2026-122555",
-      "summary": "Null pointer dereference in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122555",
-      "published": "2026-12-08T18:19:10.867000+00:00"
-    },
-    {
-      "id": "3ffd2cb9cfd13a4a",
-      "kind": "cve",
-      "cve": "CVE-2026-122553",
-      "title": "CVE-2026-122553",
-      "summary": "Use of uninitialized resource in Microsoft Office allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122553",
-      "published": "2026-12-08T18:19:10.450000+00:00"
-    },
-    {
-      "id": "02a6b963bfe56aed",
-      "kind": "cve",
-      "cve": "CVE-2026-122549",
-      "title": "CVE-2026-122549",
-      "summary": "Integer overflow or wraparound in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122549",
-      "published": "2026-12-08T18:19:10.017000+00:00"
-    },
-    {
-      "id": "97e94eaa36cc4863",
-      "kind": "cve",
-      "cve": "CVE-2026-122547",
-      "title": "CVE-2026-122547",
-      "summary": "Use after free in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122547",
-      "published": "2026-12-08T18:19:09.560000+00:00"
-    },
-    {
-      "id": "9f3480fd01cca40a",
-      "kind": "cve",
-      "cve": "CVE-2026-122541",
-      "title": "CVE-2026-122541",
-      "summary": "Double free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122541",
-      "published": "2026-12-08T18:19:08.810000+00:00"
-    },
-    {
-      "id": "9546ae8901d8264f",
-      "kind": "cve",
-      "cve": "CVE-2026-122539",
-      "title": "CVE-2026-122539",
-      "summary": "Heap-based buffer overflow in Console Window Host allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122539",
-      "published": "2026-12-08T18:19:08.613000+00:00"
-    },
-    {
-      "id": "05e7bfe5b9aa8201",
-      "kind": "cve",
-      "cve": "CVE-2026-122538",
-      "title": "CVE-2026-122538",
-      "summary": "Use after free in Windows LUAFV allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122538",
-      "published": "2026-12-08T18:19:08.350000+00:00"
-    },
-    {
-      "id": "dc0bbe7ccc5e8a74",
-      "kind": "cve",
-      "cve": "CVE-2026-122537",
-      "title": "CVE-2026-122537",
-      "summary": "Use after free in Windows NTFS allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122537",
-      "published": "2026-12-08T18:19:08.110000+00:00"
-    },
-    {
-      "id": "c4ba929485337279",
-      "kind": "cve",
-      "cve": "CVE-2026-122535",
-      "title": "CVE-2026-122535",
-      "summary": "Use after free in Windows Network Setup Service allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122535",
-      "published": "2026-12-08T18:19:07.503000+00:00"
-    },
-    {
-      "id": "52e45aee4678dac1",
-      "kind": "cve",
-      "cve": "CVE-2026-122530",
-      "title": "CVE-2026-122530",
-      "summary": "Heap-based buffer overflow in Storage Port Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122530",
-      "published": "2026-12-08T18:19:06.990000+00:00"
-    },
-    {
-      "id": "08975f61d86da55b",
-      "kind": "cve",
-      "cve": "CVE-2026-122528",
-      "title": "CVE-2026-122528",
-      "summary": "Use after free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122528",
-      "published": "2026-12-08T18:19:06.743000+00:00"
-    },
-    {
-      "id": "6efabc5e5e0ee4e7",
-      "kind": "cve",
-      "cve": "CVE-2026-122520",
-      "title": "CVE-2026-122520",
-      "summary": "Use after free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122520",
-      "published": "2026-12-08T18:19:06.250000+00:00"
-    },
-    {
-      "id": "b2d4d2b011d2e5fc",
-      "kind": "cve",
-      "cve": "CVE-2026-122519",
-      "title": "CVE-2026-122519",
-      "summary": "Untrusted pointer dereference in Windows DNS allows an unauthorized attacker to disclose information over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122519",
-      "published": "2026-12-08T18:19:06.033000+00:00"
-    },
-    {
-      "id": "07bc6dd28b262575",
-      "kind": "cve",
-      "cve": "CVE-2026-122517",
-      "title": "CVE-2026-122517",
-      "summary": "Out-of-bounds read in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122517",
-      "published": "2026-12-08T18:19:05.807000+00:00"
-    },
-    {
-      "id": "5fafbf4f12b781a2",
-      "kind": "cve",
-      "cve": "CVE-2026-122516",
-      "title": "CVE-2026-122516",
-      "summary": "Stack-based buffer overflow in Windows DNS allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122516",
-      "published": "2026-12-08T18:19:05.560000+00:00"
-    },
-    {
-      "id": "248f7ec588ab66c3",
-      "kind": "cve",
-      "cve": "CVE-2026-122514",
-      "title": "CVE-2026-122514",
-      "summary": "Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122514",
-      "published": "2026-12-08T18:19:05.323000+00:00"
     },
     {
       "id": "f021234884999087",
@@ -1839,686 +2434,6 @@
       "published": "2026-12-08T18:19:04.637000+00:00"
     },
     {
-      "id": "a2840a39a9608a2a",
-      "kind": "cve",
-      "cve": "CVE-2026-122510",
-      "title": "CVE-2026-122510",
-      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122510",
-      "published": "2026-12-08T18:19:04.423000+00:00"
-    },
-    {
-      "id": "6ab00d507f0b3231",
-      "kind": "cve",
-      "cve": "CVE-2026-122506",
-      "title": "CVE-2026-122506",
-      "summary": "Use after free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122506",
-      "published": "2026-12-08T18:19:03.780000+00:00"
-    },
-    {
-      "id": "18968917a9a278ca",
-      "kind": "cve",
-      "cve": "CVE-2026-122505",
-      "title": "CVE-2026-122505",
-      "summary": "Double free in Windows EAP-TTLS allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122505",
-      "published": "2026-12-08T18:19:03.503000+00:00"
-    },
-    {
-      "id": "f29ee0391ed8529a",
-      "kind": "cve",
-      "cve": "CVE-2026-122499",
-      "title": "CVE-2026-122499",
-      "summary": "Use after free in Windows Bluetooth Port Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122499",
-      "published": "2026-12-08T18:19:03.290000+00:00"
-    },
-    {
-      "id": "48d476898b86ee2c",
-      "kind": "cve",
-      "cve": "CVE-2026-122497",
-      "title": "CVE-2026-122497",
-      "summary": "Untrusted pointer dereference in Microsoft Bluetooth Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122497",
-      "published": "2026-12-08T18:19:03.080000+00:00"
-    },
-    {
-      "id": "e5cea3f092cc3dec",
-      "kind": "cve",
-      "cve": "CVE-2026-122492",
-      "title": "CVE-2026-122492",
-      "summary": "Use after free in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122492",
-      "published": "2026-12-08T18:19:02.827000+00:00"
-    },
-    {
-      "id": "711fa03950d7fd22",
-      "kind": "cve",
-      "cve": "CVE-2026-122490",
-      "title": "CVE-2026-122490",
-      "summary": "Use after free in Windows Filtering Platform (WFP) allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122490",
-      "published": "2026-12-08T18:19:02.577000+00:00"
-    },
-    {
-      "id": "f104b92eb58e4393",
-      "kind": "cve",
-      "cve": "CVE-2026-122487",
-      "title": "CVE-2026-122487",
-      "summary": "Use after free in Windows CD-ROM Driver allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122487",
-      "published": "2026-12-08T18:19:02.117000+00:00"
-    },
-    {
-      "id": "d0a073e158e9f2d8",
-      "kind": "cve",
-      "cve": "CVE-2026-122481",
-      "title": "CVE-2026-122481",
-      "summary": "Heap-based buffer overflow in Microsoft Trace Data Helper allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122481",
-      "published": "2026-12-08T18:19:01.897000+00:00"
-    },
-    {
-      "id": "ca6ce60915818c03",
-      "kind": "cve",
-      "cve": "CVE-2026-122479",
-      "title": "CVE-2026-122479",
-      "summary": "Use after free in Windows Push Notification Core allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122479",
-      "published": "2026-12-08T18:19:01.457000+00:00"
-    },
-    {
-      "id": "2e8730b2fb3c8eba",
-      "kind": "cve",
-      "cve": "CVE-2026-122478",
-      "title": "CVE-2026-122478",
-      "summary": "Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122478",
-      "published": "2026-12-08T18:19:01.213000+00:00"
-    },
-    {
-      "id": "542de328135cfd65",
-      "kind": "cve",
-      "cve": "CVE-2026-122295",
-      "title": "CVE-2026-122295",
-      "summary": "Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122295",
-      "published": "2026-12-08T18:19:00.973000+00:00"
-    },
-    {
-      "id": "2be009812ce787c2",
-      "kind": "cve",
-      "cve": "CVE-2026-122294",
-      "title": "CVE-2026-122294",
-      "summary": "Double free in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122294",
-      "published": "2026-12-08T18:19:00.733000+00:00"
-    },
-    {
-      "id": "1b8cd915d798e16b",
-      "kind": "cve",
-      "cve": "CVE-2026-122284",
-      "title": "CVE-2026-122284",
-      "summary": "Heap-based buffer overflow in Windows Update Stack allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122284",
-      "published": "2026-12-08T18:18:59.480000+00:00"
-    },
-    {
-      "id": "a9639518a2a26420",
-      "kind": "cve",
-      "cve": "CVE-2026-122283",
-      "title": "CVE-2026-122283",
-      "summary": "Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122283",
-      "published": "2026-12-08T18:18:59.257000+00:00"
-    },
-    {
-      "id": "54f481e541a1beb9",
-      "kind": "cve",
-      "cve": "CVE-2026-122280",
-      "title": "CVE-2026-122280",
-      "summary": "Double free in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122280",
-      "published": "2026-12-08T18:18:58.780000+00:00"
-    },
-    {
-      "id": "74fd50e808f575b6",
-      "kind": "cve",
-      "cve": "CVE-2026-122278",
-      "title": "CVE-2026-122278",
-      "summary": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122278",
-      "published": "2026-12-08T18:18:58.573000+00:00"
-    },
-    {
-      "id": "1b8d374ef4e705de",
-      "kind": "cve",
-      "cve": "CVE-2026-122277",
-      "title": "CVE-2026-122277",
-      "summary": "Use after free in Windows Hyper-V allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122277",
-      "published": "2026-12-08T18:18:58.337000+00:00"
-    },
-    {
-      "id": "f16fa1f8c41abd94",
-      "kind": "cve",
-      "cve": "CVE-2026-122275",
-      "title": "CVE-2026-122275",
-      "summary": "Heap-based buffer overflow in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122275",
-      "published": "2026-12-08T18:18:58.110000+00:00"
-    },
-    {
-      "id": "ab12d4018756f097",
-      "kind": "cve",
-      "cve": "CVE-2026-122273",
-      "title": "CVE-2026-122273",
-      "summary": "Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122273",
-      "published": "2026-12-08T18:18:57.847000+00:00"
-    },
-    {
-      "id": "efd834ef1407ae02",
-      "kind": "cve",
-      "cve": "CVE-2026-122272",
-      "title": "CVE-2026-122272",
-      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122272",
-      "published": "2026-12-08T18:18:57.627000+00:00"
-    },
-    {
-      "id": "4f80223fcd43401c",
-      "kind": "cve",
-      "cve": "CVE-2026-122219",
-      "title": "CVE-2026-122219",
-      "summary": "Heap-based buffer overflow in Windows GDI+ allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122219",
-      "published": "2026-12-08T18:18:57.340000+00:00"
-    },
-    {
-      "id": "5041c7383f2e1add",
-      "kind": "cve",
-      "cve": "CVE-2026-122218",
-      "title": "CVE-2026-122218",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122218",
-      "published": "2026-12-08T18:18:57.110000+00:00"
-    },
-    {
-      "id": "dc576cd996c610ad",
-      "kind": "cve",
-      "cve": "CVE-2026-122217",
-      "title": "CVE-2026-122217",
-      "summary": "Improper authentication in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122217",
-      "published": "2026-12-08T18:18:56.870000+00:00"
-    },
-    {
-      "id": "7c20e25f85999b5c",
-      "kind": "cve",
-      "cve": "CVE-2026-122216",
-      "title": "CVE-2026-122216",
-      "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122216",
-      "published": "2026-12-08T18:18:56.677000+00:00"
-    },
-    {
-      "id": "82d01b7810b95633",
-      "kind": "cve",
-      "cve": "CVE-2026-122215",
-      "title": "CVE-2026-122215",
-      "summary": "Double free in Windows Cryptographic Services allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 8.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122215",
-      "published": "2026-12-08T18:18:56.440000+00:00"
-    },
-    {
-      "id": "0fd8dd28739bd1ab",
-      "kind": "cve",
-      "cve": "CVE-2026-122214",
-      "title": "CVE-2026-122214",
-      "summary": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122214",
-      "published": "2026-12-08T18:18:56.193000+00:00"
-    },
-    {
-      "id": "7920dcbd24d3d831",
-      "kind": "cve",
-      "cve": "CVE-2026-122213",
-      "title": "CVE-2026-122213",
-      "summary": "Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122213",
-      "published": "2026-12-08T18:18:55.933000+00:00"
-    },
-    {
-      "id": "45405a004a00fd55",
-      "kind": "cve",
-      "cve": "CVE-2026-122212",
-      "title": "CVE-2026-122212",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122212",
-      "published": "2026-12-08T18:18:55.663000+00:00"
-    },
-    {
-      "id": "d6a540fa220ede2b",
-      "kind": "cve",
-      "cve": "CVE-2026-122209",
-      "title": "CVE-2026-122209",
-      "summary": "Release of invalid pointer or reference in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122209",
-      "published": "2026-12-08T18:18:55.433000+00:00"
-    },
-    {
-      "id": "87348174d72db251",
-      "kind": "cve",
-      "cve": "CVE-2026-122208",
-      "title": "CVE-2026-122208",
-      "summary": "Heap-based buffer overflow in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122208",
-      "published": "2026-12-08T18:18:55.243000+00:00"
-    },
-    {
-      "id": "4d186af5126beb76",
-      "kind": "cve",
-      "cve": "CVE-2026-122207",
-      "title": "CVE-2026-122207",
-      "summary": "Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122207",
-      "published": "2026-12-08T18:18:55.047000+00:00"
-    },
-    {
-      "id": "13b3d0c09b52ed86",
-      "kind": "cve",
-      "cve": "CVE-2026-122206",
-      "title": "CVE-2026-122206",
-      "summary": "Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122206",
-      "published": "2026-12-08T18:18:54.843000+00:00"
-    },
-    {
-      "id": "5a9512cbee5f4094",
-      "kind": "cve",
-      "cve": "CVE-2026-122205",
-      "title": "CVE-2026-122205",
-      "summary": "Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122205",
-      "published": "2026-12-08T18:18:54.590000+00:00"
-    },
-    {
-      "id": "409f431912c15f01",
-      "kind": "cve",
-      "cve": "CVE-2026-122203",
-      "title": "CVE-2026-122203",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122203",
-      "published": "2026-12-08T18:18:54.183000+00:00"
-    },
-    {
-      "id": "bde78c18d5a708f6",
-      "kind": "cve",
-      "cve": "CVE-2026-122202",
-      "title": "CVE-2026-122202",
-      "summary": "Use after free in Windows Local Security Authority (LSA) allows an authorized attacker to execute code over a network.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122202",
-      "published": "2026-12-08T18:18:53.947000+00:00"
-    },
-    {
-      "id": "ffa11dc3e398a64f",
-      "kind": "cve",
-      "cve": "CVE-2026-122201",
-      "title": "CVE-2026-122201",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122201",
-      "published": "2026-12-08T18:18:53.727000+00:00"
-    },
-    {
-      "id": "60620ebf10829093",
-      "kind": "cve",
-      "cve": "CVE-2026-122200",
-      "title": "CVE-2026-122200",
-      "summary": "Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122200",
-      "published": "2026-12-08T18:18:53.480000+00:00"
-    },
-    {
-      "id": "e21cc4528970cee1",
-      "kind": "cve",
-      "cve": "CVE-2026-122199",
-      "title": "CVE-2026-122199",
-      "summary": "Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122199",
-      "published": "2026-12-08T18:18:53.227000+00:00"
-    },
-    {
-      "id": "9acd06e838043309",
-      "kind": "cve",
-      "cve": "CVE-2026-122187",
-      "title": "CVE-2026-122187",
-      "summary": "Improper certificate validation in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network.",
-      "severity": "HIGH",
-      "score": 7.4,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122187",
-      "published": "2026-12-08T18:18:52.850000+00:00"
-    },
-    {
       "id": "5e8a3f41024d1e91",
       "kind": "cve",
       "cve": "CVE-2026-122185",
@@ -2534,261 +2449,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122185",
       "published": "2026-12-08T18:18:52.663000+00:00"
-    },
-    {
-      "id": "75679b783f7918fe",
-      "kind": "cve",
-      "cve": "CVE-2026-121666",
-      "title": "CVE-2026-121666",
-      "summary": "Missing authentication for critical function in Azure CycleCloud allows an unauthorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121666",
-      "published": "2026-12-08T18:18:52.457000+00:00"
-    },
-    {
-      "id": "e54e61865bac1281",
-      "kind": "cve",
-      "cve": "CVE-2026-119973",
-      "title": "CVE-2026-119973",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 8.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119973",
-      "published": "2026-12-08T18:18:51.687000+00:00"
-    },
-    {
-      "id": "5e732443595823e1",
-      "kind": "cve",
-      "cve": "CVE-2026-118284",
-      "title": "CVE-2026-118284",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118284",
-      "published": "2026-12-08T18:18:49.040000+00:00"
-    },
-    {
-      "id": "282a9391023fddb7",
-      "kind": "cve",
-      "cve": "CVE-2026-118281",
-      "title": "CVE-2026-118281",
-      "summary": "Improper handling of length parameter inconsistency in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 8.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118281",
-      "published": "2026-12-08T18:18:48.770000+00:00"
-    },
-    {
-      "id": "3c54ae2c032f3c5c",
-      "kind": "cve",
-      "cve": "CVE-2026-118158",
-      "title": "CVE-2026-118158",
-      "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118158",
-      "published": "2026-12-08T18:18:48.563000+00:00"
-    },
-    {
-      "id": "f7ecd81f2f05f4f3",
-      "kind": "cve",
-      "cve": "CVE-2026-118155",
-      "title": "CVE-2026-118155",
-      "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118155",
-      "published": "2026-12-08T18:18:48.350000+00:00"
-    },
-    {
-      "id": "40bb96784c760ecc",
-      "kind": "cve",
-      "cve": "CVE-2026-118121",
-      "title": "CVE-2026-118121",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118121",
-      "published": "2026-12-08T18:18:48.097000+00:00"
-    },
-    {
-      "id": "016fe9630961580d",
-      "kind": "cve",
-      "cve": "CVE-2026-116713",
-      "title": "CVE-2026-116713",
-      "summary": "Null pointer dereference in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116713",
-      "published": "2026-12-08T18:18:47.850000+00:00"
-    },
-    {
-      "id": "e5549703de770d2d",
-      "kind": "cve",
-      "cve": "CVE-2026-116711",
-      "title": "CVE-2026-116711",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 8.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116711",
-      "published": "2026-12-08T18:18:47.620000+00:00"
-    },
-    {
-      "id": "5b591ee7387a2588",
-      "kind": "cve",
-      "cve": "CVE-2026-116709",
-      "title": "CVE-2026-116709",
-      "summary": "Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116709",
-      "published": "2026-12-08T18:18:47.383000+00:00"
-    },
-    {
-      "id": "4851656a042334b7",
-      "kind": "cve",
-      "cve": "CVE-2026-109470",
-      "title": "CVE-2026-109470",
-      "summary": "Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109470",
-      "published": "2026-12-08T18:18:39.327000+00:00"
-    },
-    {
-      "id": "66c3d0f0caa4c923",
-      "kind": "cve",
-      "cve": "CVE-2026-109458",
-      "title": "CVE-2026-109458",
-      "summary": "Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109458",
-      "published": "2026-12-08T18:18:39.123000+00:00"
-    },
-    {
-      "id": "2681b9056f797706",
-      "kind": "cve",
-      "cve": "CVE-2026-105730",
-      "title": "CVE-2026-105730",
-      "summary": "Use after free in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105730",
-      "published": "2026-12-08T18:18:38.923000+00:00"
-    },
-    {
-      "id": "589a1f85a717be01",
-      "kind": "cve",
-      "cve": "CVE-2026-105555",
-      "title": "CVE-2026-105555",
-      "summary": "Integer underflow (wrap or wraparound) in Windows Maps allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 7.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105555",
-      "published": "2026-12-08T18:18:38.433000+00:00"
-    },
-    {
-      "id": "76b340fdd89d99ae",
-      "kind": "cve",
-      "cve": "CVE-2026-103566",
-      "title": "CVE-2026-103566",
-      "summary": "Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
-      "severity": "HIGH",
-      "score": 8.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103566",
-      "published": "2026-12-08T18:18:37.600000+00:00"
     },
     {
       "id": "fd1fc8469dd33ab0",
@@ -3165,23 +2825,6 @@
       "published": "2026-12-08T16:18:08.457000+00:00"
     },
     {
-      "id": "f4f5486d6ff5a202",
-      "kind": "cve",
-      "cve": "CVE-2026-147374",
-      "title": "CVE-2026-147374",
-      "summary": "tgt through 1.0.99 contains a heap buffer overflow in iscsi_rx_handler()/do_recv() in usr/iscsi/iscsid.c that allows logged-in initiators to overwrite heap memory. Attackers can send Logout, Task Management, or zero-length SCSI Command PDUs…",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147374",
-      "published": "2026-12-08T15:18:02.877000+00:00"
-    },
-    {
       "id": "e0f99f0994df3ab8",
       "kind": "cve",
       "cve": "CVE-2026-147291",
@@ -3197,40 +2840,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147291",
       "published": "2026-12-08T15:18:02.340000+00:00"
-    },
-    {
-      "id": "63371344a5d892d3",
-      "kind": "cve",
-      "cve": "CVE-2026-147288",
-      "title": "CVE-2026-147288",
-      "summary": "RT-Thread through 5.3.0 contains a type confusion vulnerability in mqueue.c that allows local RT-Smart user processes to read and write kernel memory by passing non-mqueue descriptors to mq_*() functions. Attackers can pass a signalfd whose…",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147288",
-      "published": "2026-12-08T15:18:01.730000+00:00"
-    },
-    {
-      "id": "45e7432acdaacaf1",
-      "kind": "cve",
-      "cve": "CVE-2026-147279",
-      "title": "CVE-2026-147279",
-      "summary": "Atom through 7.0 contains an authorization bypass vulnerability in the Custom Components API that allows attackers to access other users' private components by supplying a victim's ID in the user_id query parameter. Attackers who know a vic…",
-      "severity": "HIGH",
-      "score": 7.4,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147279",
-      "published": "2026-12-08T15:17:59.827000+00:00"
     },
     {
       "id": "e9e844924890d9aa",
@@ -3250,23 +2859,6 @@
       "published": "2026-12-08T15:17:59.470000+00:00"
     },
     {
-      "id": "6e30cacab42c3677",
-      "kind": "cve",
-      "cve": "CVE-2026-147270",
-      "title": "CVE-2026-147270",
-      "summary": "InternLM LMDeploy through 0.18.0 contains an uncontrolled resource consumption vulnerability in _load_http_url() that allows unauthenticated remote attackers to exhaust server memory by supplying a media URL. Attackers can submit chat compl…",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147270",
-      "published": "2026-12-08T15:17:58.177000+00:00"
-    },
-    {
       "id": "872ba0eb08ea9f54",
       "kind": "cve",
       "cve": "CVE-2026-147268",
@@ -3282,57 +2874,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147268",
       "published": "2026-12-08T15:17:57.773000+00:00"
-    },
-    {
-      "id": "c0e83d04185ff506",
-      "kind": "cve",
-      "cve": "CVE-2026-144308",
-      "title": "CVE-2026-144308",
-      "summary": "A maliciously crafted webpage, when visited by a user with the Autodesk Fusion desktop application running, can trigger an Information Exposure vulnerability in the application's local WebSocket service. A malicious actor may leverage this…",
-      "severity": "HIGH",
-      "score": 8.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144308",
-      "published": "2026-12-08T15:17:48.617000+00:00"
-    },
-    {
-      "id": "b533b9a820084a9f",
-      "kind": "cve",
-      "cve": "CVE-2026-144223",
-      "title": "CVE-2026-144223",
-      "summary": "An unauthenticated local process, when accessing the embedded WebView debugging interface in the Autodesk Fusion desktop application, can trigger an Improper Access Control vulnerability. A malicious actor may leverage this vulnerability to…",
-      "severity": "HIGH",
-      "score": 8.6,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144223",
-      "published": "2026-12-08T15:17:48.467000+00:00"
-    },
-    {
-      "id": "f4bc7718fd20b920",
-      "kind": "cve",
-      "cve": "CVE-2026-144222",
-      "title": "CVE-2026-144222",
-      "summary": "A maliciously crafted script or add-in, when executed in the Autodesk Fusion desktop application, can trigger an Exposed Dangerous Method or Function vulnerability through an exposed text command. A malicious actor may leverage this vulnera…",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144222",
-      "published": "2026-12-08T15:17:48.300000+00:00"
     },
     {
       "id": "c60838d61a876aa5",
@@ -3590,23 +3131,6 @@
       "published": "2026-12-08T06:10:57+00:00"
     },
     {
-      "id": "a9b7590b62f80830",
-      "kind": "cve",
-      "cve": "CVE-2026-89123",
-      "title": "CVE-2026-89123",
-      "summary": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, c…",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89123",
-      "published": "2026-12-08T02:18:52.547000+00:00"
-    },
-    {
       "id": "50327284293edf3b",
       "kind": "cve",
       "cve": "CVE-2026-89109",
@@ -3622,23 +3146,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-89109",
       "published": "2026-12-08T02:18:52.370000+00:00"
-    },
-    {
-      "id": "4158b7232d9db572",
-      "kind": "cve",
-      "cve": "CVE-2026-66769",
-      "title": "CVE-2026-66769",
-      "summary": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affecte…",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-66769",
-      "published": "2026-12-08T02:18:52.200000+00:00"
     },
     {
       "id": "e9fe6c215a8b4300",
@@ -3690,23 +3197,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120172",
       "published": "2026-12-08T02:18:38.383000+00:00"
-    },
-    {
-      "id": "416b76282b03f41c",
-      "kind": "cve",
-      "cve": "CVE-2026-120171",
-      "title": "CVE-2026-120171",
-      "summary": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including m…",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120171",
-      "published": "2026-12-08T02:18:38.223000+00:00"
     },
     {
       "id": "f849f25593a2473e",
@@ -4251,6 +3741,516 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145860",
       "published": "2026-12-07T05:19:02.830000+00:00"
+    },
+    {
+      "id": "3c086c9b43494984",
+      "kind": "cve",
+      "cve": "CVE-2026-145858",
+      "title": "CVE-2026-145858",
+      "summary": "A flaw has been found in Edimax BR-6288ACL 1.12. Affected by this issue is the function mp of the file /goform/mp. Executing a manipulation of the argument command can lead to os command injection. It is possible to launch the attack remote…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145858",
+      "published": "2026-12-07T04:17:15.530000+00:00"
+    },
+    {
+      "id": "31471b95732d5880",
+      "kind": "research",
+      "cve": null,
+      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
+      "severity": "",
+      "score": null,
+      "source": "SANS ISC",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://isc.sans.edu/diary/rss/33580",
+      "published": "2026-12-07T02:15:11+00:00"
+    },
+    {
+      "id": "ab5947e00b6cd4a9",
+      "kind": "cve",
+      "cve": "CVE-2026-145771",
+      "title": "CVE-2026-145771",
+      "summary": "A security flaw has been discovered in Edimax BR-6288ACL up to 1.12. This impacts the function wlgetHiddenSSIDinfo5g of the file /goform/formWlbasic5G. The manipulation of the argument repeaterSSID results in os command injection. The attac…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145771",
+      "published": "2026-12-07T01:17:31.980000+00:00"
+    },
+    {
+      "id": "ea0aca6aaf40e031",
+      "kind": "cve",
+      "cve": "CVE-2026-145769",
+      "title": "CVE-2026-145769",
+      "summary": "A vulnerability was determined in Edimax BR-6288ACL up to 1.12. The impacted element is an unknown function of the file /goform/formWlanMP. Executing a manipulation of the argument e2pTxFreqOffset can lead to os command injection. It is pos…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145769",
+      "published": "2026-12-07T01:17:31.363000+00:00"
+    },
+    {
+      "id": "e2e58486c9091f09",
+      "kind": "cve",
+      "cve": "CVE-2026-145767",
+      "title": "CVE-2026-145767",
+      "summary": "A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. Such manipulation of the argument submit-url leads to command injection. The attack may be performed from remote.…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145767",
+      "published": "2026-12-07T00:18:34.550000+00:00"
+    },
+    {
+      "id": "66584dd0da7fa7da",
+      "kind": "cve",
+      "cve": "CVE-2026-145693",
+      "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can ex…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "Microsoft",
+      "product": "Exchange Server",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "published": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "id": "5493a6ec489d63e3",
+      "kind": "research",
+      "cve": null,
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "summary": "A new major Wireshark version was released: version 5 . &#xd;",
+      "severity": "",
+      "score": null,
+      "source": "SANS ISC",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://isc.sans.edu/diary/rss/33578",
+      "published": "2026-12-06T21:21:01+00:00"
+    },
+    {
+      "id": "aebcd654dc77df4b",
+      "kind": "cve",
+      "cve": "CVE-2026-145826",
+      "title": "CVE-2026-145826",
+      "summary": "Assinador Serpro before 4.6.0 contains an improper certificate validation vulnerability that allows network-positioned attackers to intercept HTTPS traffic by exploiting disabled TLS certificate and hostname checks. Attackers can present se…",
+      "severity": "HIGH",
+      "score": 7.4,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145826",
+      "published": "2026-12-06T19:17:00.037000+00:00"
+    },
+    {
+      "id": "ab37b6f78f444726",
+      "kind": "cve",
+      "cve": "CVE-2026-145808",
+      "title": "CVE-2026-145808",
+      "summary": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary l…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808",
+      "published": "2026-12-06T19:16:56.627000+00:00"
+    },
+    {
+      "id": "b193ab83650b7e9d",
+      "kind": "cve",
+      "cve": "CVE-2026-145803",
+      "title": "CVE-2026-145803",
+      "summary": "ACF Frontend Admin 3.30.2 before 3.30.6 contains a missing authorization vulnerability in the add_user branch of main/frontend/forms/actions/user.php that lets authenticated users assign privileged roles. Logged-in Subscribers can submit a…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145803",
+      "published": "2026-12-06T15:16:45.950000+00:00"
+    },
+    {
+      "id": "137b84d3536eb701",
+      "kind": "cve",
+      "cve": "CVE-2026-145669",
+      "title": "CVE-2026-145669",
+      "summary": "JeecgBoot before 3.9.6 contains a missing authorization vulnerability in OnlineBaseExtAPIController that allows low-privileged authenticated users to bypass per-form authorization on /online/api endpoints. Attackers can call queryAllDataByT…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145669",
+      "published": "2026-12-06T15:16:43.603000+00:00"
+    },
+    {
+      "id": "097627eb1a5d6e1b",
+      "kind": "cve",
+      "cve": "CVE-2026-145627",
+      "title": "CVE-2026-145627",
+      "summary": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to bypass the Custom CSS sanitizer by using CSS-escaped at-keywords. Attackers can save escaped @import rules in branding settings to load extern…",
+      "severity": "HIGH",
+      "score": 8.7,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145627",
+      "published": "2026-12-06T01:18:19.123000+00:00"
+    },
+    {
+      "id": "848d6169765b9c40",
+      "kind": "cve",
+      "cve": "CVE-2026-145613",
+      "title": "CVE-2026-145613",
+      "summary": "MONAI from 1.0.0 before 1.6.2 contains an OS command injection vulnerability in Auto3DSeg AutoRunner that allows attackers to execute commands via the work_dir field. Attackers can supply a YAML configuration with shell metacharacters in wo…",
+      "severity": "HIGH",
+      "score": 7.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145613",
+      "published": "2026-12-06T01:18:16.400000+00:00"
+    },
+    {
+      "id": "14c06a6777fef75f",
+      "kind": "cve",
+      "cve": "CVE-2026-145609",
+      "title": "CVE-2026-145609",
+      "summary": "MONAI before 1.6.2 contains an unsafe class loading vulnerability in nnunet_bundle.py that allows attackers to invoke arbitrary callables via an attacker-controlled plans.json network_class_name. Attackers can distribute a malicious nnUNet…",
+      "severity": "HIGH",
+      "score": 8.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145609",
+      "published": "2026-12-06T01:18:15.590000+00:00"
+    },
+    {
+      "id": "e1bbad91536c4cbd",
+      "kind": "cve",
+      "cve": "CVE-2026-145581",
+      "title": "CVE-2026-145581",
+      "summary": "Dockhand before 1.0.43 contains a missing authorization vulnerability in the server.js WebSocket terminal handler that allows low-privilege users to bypass the containers:exec permission check. Attackers with any environment role can open a…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145581",
+      "published": "2026-12-06T01:18:10.153000+00:00"
+    },
+    {
+      "id": "50afcaf81d82fd0a",
+      "kind": "research",
+      "cve": null,
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in so…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": "2026-12-05T18:12:30+00:00"
+    },
+    {
+      "id": "adfec11ac3ac94f2",
+      "kind": "research",
+      "cve": null,
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaig…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "published": "2026-12-05T17:28:53+00:00"
+    },
+    {
+      "id": "2ce1bfce29ede572",
+      "kind": "research",
+      "cve": null,
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Goog…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "published": "2026-12-05T11:17:01+00:00"
+    },
+    {
+      "id": "615036abdf2c70e1",
+      "kind": "research",
+      "cve": null,
+      "title": "The State of Cybersecurity in the Age of AI",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surf…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "published": "2026-12-05T11:16:48+00:00"
+    },
+    {
+      "id": "d4d78b40951e2af8",
+      "kind": "research",
+      "cve": null,
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "published": "2026-12-05T11:04:59+00:00"
+    },
+    {
+      "id": "bf5b1116b5d1b399",
+      "kind": "research",
+      "cve": null,
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatori…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "published": "2026-12-05T05:55:22+00:00"
+    },
+    {
+      "id": "a1ce6eda0fee6ace",
+      "kind": "research",
+      "cve": null,
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published": "2026-12-05T05:51:09+00:00"
+    },
+    {
+      "id": "8d50f433820ea2af",
+      "kind": "research",
+      "cve": "CVE-2026-114938",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&&#x23&#x3b;x26&#x3b;&#x23&#x3b;39&#x3b;s BASE64 decoder can be exploited by passing specially craf…",
+      "severity": "",
+      "score": null,
+      "source": "SANS ISC",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "published": "2026-12-04T17:26:31+00:00"
+    },
+    {
+      "id": "7609e1ac9654ef9f",
+      "kind": "research",
+      "cve": null,
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, sup…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "published": "2026-12-04T16:16:11+00:00"
+    },
+    {
+      "id": "8bd7b2454b821030",
+      "kind": "research",
+      "cve": null,
+      "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+      "summary": "",
+      "severity": "",
+      "score": null,
+      "source": "Rapid7",
+      "tags": [
+        "RESEARCH"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
+      "published": "2026-12-04T15:31:28+00:00"
+    },
+    {
+      "id": "ee7a726909462928",
+      "kind": "research",
+      "cve": null,
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "published": "2026-12-04T12:02:04+00:00"
+    },
+    {
+      "id": "6b07480ef2f13f43",
+      "kind": "research",
+      "cve": null,
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "published": "2026-12-04T11:36:14+00:00"
+    },
+    {
+      "id": "2bfe74fb19d503b2",
+      "kind": "research",
+      "cve": null,
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling t…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "published": "2026-12-04T11:01:47+00:00"
+    },
+    {
+      "id": "755590243c1a2367",
+      "kind": "cve",
+      "cve": "CVE-2026-139934",
+      "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "summary": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative op…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "id": "b5348c46772d9ebc",
+      "kind": "cve",
+      "cve": "CVE-2026-80325",
+      "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "summary": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user…",
+      "severity": "CRITICAL",
+      "score": null,
+      "source": "CISA KEV",
+      "tags": [
+        "KEV"
+      ],
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "published": "2026-12-04T00:00:00+00:00"
     }
   ]
 }
