@@ -1,7 +1,704 @@
 {
-  "generated": "2026-12-18T06:02:49.199215+00:00",
+  "generated": "2026-12-18T13:30:52.317559+00:00",
   "count": 250,
   "items": [
+    {
+      "id": "339deab339c87594",
+      "kind": "cve",
+      "cve": "CVE-2026-155670",
+      "title": "CVE-2026-155670",
+      "summary": "Sharkey through 2025.4.8 contains an incorrect authorization vulnerability in the admin/reset-password endpoint that allows moderators to reset passwords of non-root administrator accounts. Attackers with the moderator role can reset an adm…",
+      "severity": "HIGH",
+      "score": 7.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155670",
+      "published": "2026-12-18T13:18:07.570000+00:00"
+    },
+    {
+      "id": "06c52c19d24c24fa",
+      "kind": "cve",
+      "cve": "CVE-2026-155668",
+      "title": "CVE-2026-155668",
+      "summary": "Pangolin 1.25.0-rc.0 before 1.27.2 contains an incorrect authorization vulnerability in createRedirect and updateRedirect that allows organization admins to claim hostnames belonging to other organizations or the dashboard. Attackers admini…",
+      "severity": "HIGH",
+      "score": 8.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155668",
+      "published": "2026-12-18T13:18:06.923000+00:00"
+    },
+    {
+      "id": "77b1066191ae2ac2",
+      "kind": "cve",
+      "cve": "CVE-2026-155665",
+      "title": "CVE-2026-155665",
+      "summary": "DeepWiki-Open through commit 327da97 contains an improper link resolution vulnerability in the repository indexer that allows unauthenticated attackers to read files outside the checkout via symlinks. Attackers can submit a repository with…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155665",
+      "published": "2026-12-18T13:18:06.120000+00:00"
+    },
+    {
+      "id": "5efc97ae02ac23ec",
+      "kind": "cve",
+      "cve": "CVE-2026-155664",
+      "title": "CVE-2026-155664",
+      "summary": "AstronRPA through 1.1.7 contains a missing authentication vulnerability in the astronverse-scheduler service, which binds to 0.0.0.0 and exempts /terminal/ and /executor/ routes from local-only checks. Unauthenticated remote attackers reach…",
+      "severity": "HIGH",
+      "score": 8.6,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155664",
+      "published": "2026-12-18T13:18:05.897000+00:00"
+    },
+    {
+      "id": "181a81963bb878cf",
+      "kind": "cve",
+      "cve": "CVE-2026-155660",
+      "title": "CVE-2026-155660",
+      "summary": "Robusta before 0.55.0 contains a missing authentication vulnerability that allows network-adjacent attackers to invoke playbook actions via the runner's POST /api/trigger endpoint. Attackers with network access, such as a compromised pod, c…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155660",
+      "published": "2026-12-18T13:18:04.970000+00:00"
+    },
+    {
+      "id": "f7073a00898a43f5",
+      "kind": "cve",
+      "cve": "CVE-2026-155655",
+      "title": "CVE-2026-155655",
+      "summary": "RaspAP raspap-webgui through 3.6.0 contains an OS command injection vulnerability in saveDHCPConfig that allows authenticated administrators to execute commands via the interface POST parameter. Attackers can save a DHCP configuration for a…",
+      "severity": "HIGH",
+      "score": 7.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155655",
+      "published": "2026-12-18T13:18:03.673000+00:00"
+    },
+    {
+      "id": "482c8a76db74b849",
+      "kind": "cve",
+      "cve": "CVE-2026-155652",
+      "title": "CVE-2026-155652",
+      "summary": "pdf-reader through 2.16.0 contains a memory allocation without limits vulnerability in PDF::Reader::CidWidths#parse_second_form that expands CID font /W ranges without bounds. Attackers can supply a tiny PDF declaring a huge /W first-final-…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155652",
+      "published": "2026-12-18T13:18:02.983000+00:00"
+    },
+    {
+      "id": "4e11564ce6a46cc9",
+      "kind": "cve",
+      "cve": "CVE-2026-155651",
+      "title": "CVE-2026-155651",
+      "summary": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in PDF::Reader::Filter::Depredict#tiff_depredict that allows attackers to hang parsing by supplying non-positive /Columns or /Colors values. Attackers can craft a small PDF w…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155651",
+      "published": "2026-12-18T13:18:02.733000+00:00"
+    },
+    {
+      "id": "641a8440addfd944",
+      "kind": "cve",
+      "cve": "CVE-2026-155650",
+      "title": "CVE-2026-155650",
+      "summary": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in ObjectStream#offsets that allows attackers to hang processing by declaring a huge /N count in an object stream. Attackers can supply a small crafted PDF that pins the CPU…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155650",
+      "published": "2026-12-18T13:18:02.497000+00:00"
+    },
+    {
+      "id": "250025a67debc38b",
+      "kind": "cve",
+      "cve": "CVE-2026-155649",
+      "title": "CVE-2026-155649",
+      "summary": "pdf-reader through 2.16.0 contains a denial of service vulnerability in XRef#load_xref_stream in lib/pdf/reader/xref.rb that loops over every object ID claimed by /Size or /Index. Attackers can supply a tiny PDF whose xref stream claims a h…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155649",
+      "published": "2026-12-18T13:18:02.267000+00:00"
+    },
+    {
+      "id": "51564daa156bc865",
+      "kind": "cve",
+      "cve": "CVE-2026-155648",
+      "title": "CVE-2026-155648",
+      "summary": "large_image through 1.37.0 contains an insecure deserialization vulnerability in the girder-large-image plugin that allows authenticated users with item write access to execute code via pickle.loads. Attackers can attach a crafted pickle as…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155648",
+      "published": "2026-12-18T13:18:02.017000+00:00"
+    },
+    {
+      "id": "978449e31c524eba",
+      "kind": "cve",
+      "cve": "CVE-2026-155627",
+      "title": "CVE-2026-155627",
+      "summary": "GoTrue through 1.0.1 contains an authorization bypass vulnerability that allows role-based admins of one audience to manage users of another audience because loadUser never checks the target's audience. Attackers can send GET, PUT or DELETE…",
+      "severity": "HIGH",
+      "score": 7.2,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155627",
+      "published": "2026-12-18T13:18:01.210000+00:00"
+    },
+    {
+      "id": "92801c94f18851c4",
+      "kind": "cve",
+      "cve": "CVE-2026-155626",
+      "title": "CVE-2026-155626",
+      "summary": "GoTrue through 1.0.1 contains an account pre-hijacking vulnerability in internalExternalProviderCallback that confirms unconfirmed accounts on external provider login without clearing the existing encrypted_password. Unauthenticated attacke…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155626",
+      "published": "2026-12-18T13:18:01.027000+00:00"
+    },
+    {
+      "id": "1da0e6d7713df076",
+      "kind": "cve",
+      "cve": "CVE-2026-155599",
+      "title": "CVE-2026-155599",
+      "summary": "VoidAuth through 1.19.4 contains an authentication bypass vulnerability that allows attackers to skip TOTP multi-factor authentication by enrolling passkeys through password-reset endpoints. Attackers holding a victim's password-reset link…",
+      "severity": "HIGH",
+      "score": 7.4,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155599",
+      "published": "2026-12-18T13:18:00.597000+00:00"
+    },
+    {
+      "id": "b6b6f72812f959a6",
+      "kind": "cve",
+      "cve": "CVE-2026-155598",
+      "title": "CVE-2026-155598",
+      "summary": "Dropwizard through 5.0.2 contains an uncontrolled resource consumption vulnerability that allows unauthenticated remote attackers to exhaust memory because GzipHandlerFactory enables unbounded request inflation by default. Attackers can sen…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155598",
+      "published": "2026-12-18T13:18:00.383000+00:00"
+    },
+    {
+      "id": "3317c5b81ca6fbb0",
+      "kind": "cve",
+      "cve": "CVE-2026-155597",
+      "title": "CVE-2026-155597",
+      "summary": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supp…",
+      "severity": "CRITICAL",
+      "score": 9.6,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
+      "published": "2026-12-18T13:18:00.193000+00:00"
+    },
+    {
+      "id": "fd499ceb800d3404",
+      "kind": "cve",
+      "cve": "CVE-2026-155596",
+      "title": "CVE-2026-155596",
+      "summary": "ZITADEL 4.0.0 before 4.20.8 contains an authorization bypass in the Management API UpdateUserGrant endpoint, which checks user.grant.write in the caller's organization but locates the target user grant by ID alone. Attackers holding user.gr…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155596",
+      "published": "2026-12-18T13:17:59.997000+00:00"
+    },
+    {
+      "id": "7ae26c87249c0cdc",
+      "kind": "cve",
+      "cve": "CVE-2026-155595",
+      "title": "CVE-2026-155595",
+      "summary": "ZITADEL 4.0.0 before 4.20.8 contains an authorization bypass vulnerability in the User Service v2 password_reset endpoint that returns reset codes without the user.write permission. Malicious application operators holding a victim token wit…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155595",
+      "published": "2026-12-18T13:17:59.780000+00:00"
+    },
+    {
+      "id": "b0521988fffc5b9b",
+      "kind": "cve",
+      "cve": "CVE-2026-155594",
+      "title": "CVE-2026-155594",
+      "summary": "ZITADEL 4.2.0 before 4.20.8 does not validate that admins[].roles values supplied to the Management API V1 project-creation endpoint (POST /management/v1/projects) are project-scoped roles. An authenticated user holding the ORG_PROJECT_CREA…",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155594",
+      "published": "2026-12-18T13:17:59.580000+00:00"
+    },
+    {
+      "id": "1e16900cacd773e2",
+      "kind": "cve",
+      "cve": "CVE-2026-155593",
+      "title": "CVE-2026-155593",
+      "summary": "ZITADEL from 4.0.0 before 4.20.8 contains an unauthenticated information disclosure vulnerability in the /saml/v2/attribute endpoint that answers SAML attribute queries without checking the requester. Attackers knowing a login name and any…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155593",
+      "published": "2026-12-18T13:17:59.390000+00:00"
+    },
+    {
+      "id": "85d3a257038664f4",
+      "kind": "cve",
+      "cve": "CVE-2026-155592",
+      "title": "CVE-2026-155592",
+      "summary": "ZITADEL from 4.15.2 before 4.22.1 contains an authorization bypass vulnerability that allows organization administrators to take over other organizations' projects by creating a project with an existing project ID. Attackers can supply a kn…",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155592",
+      "published": "2026-12-18T13:17:59.207000+00:00"
+    },
+    {
+      "id": "e5a53518f3d620b6",
+      "kind": "cve",
+      "cve": "CVE-2026-138673",
+      "title": "CVE-2026-138673",
+      "summary": "Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO PrestaShop Payment Module allows Authentication Bypass. This issue affects SanalPosPRO PrestaShop Payment Module: from 10.…",
+      "severity": "CRITICAL",
+      "score": 9.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138673",
+      "published": "2026-12-18T12:18:43.007000+00:00"
+    },
+    {
+      "id": "3ae866dfddc080fb",
+      "kind": "research",
+      "cve": null,
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "published": "2026-12-18T12:02:23+00:00"
+    },
+    {
+      "id": "12db1dfe5357769f",
+      "kind": "research",
+      "cve": null,
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "published": "2026-12-18T11:37:38+00:00"
+    },
+    {
+      "id": "8a086d7abc3495e4",
+      "kind": "research",
+      "cve": null,
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "published": "2026-12-18T11:25:19+00:00"
+    },
+    {
+      "id": "99c21b655725e65a",
+      "kind": "cve",
+      "cve": "CVE-2026-155295",
+      "title": "CVE-2026-155295",
+      "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAccountCfg/setVpnAccountCfg/delVpnAccountCfg of the component shttpd. The manipulation leads to missing authentication. It…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155295",
+      "published": "2026-12-18T11:17:57.683000+00:00"
+    },
+    {
+      "id": "c35df5f5724d49ce",
+      "kind": "cve",
+      "cve": "CVE-2026-155294",
+      "title": "CVE-2026-155294",
+      "summary": "A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of the file /cgi-bin/cstecgi.cgi?t=app of the component shttpd. Executing a manipulation of the argument p can lead to auth…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155294",
+      "published": "2026-12-18T11:17:57.420000+00:00"
+    },
+    {
+      "id": "49424753db528217",
+      "kind": "cve",
+      "cve": "CVE-2026-154579",
+      "title": "CVE-2026-154579",
+      "summary": "A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During the window between operator installation and the first creation of the MulticlusterHub custom resource (CR), a user with…",
+      "severity": "HIGH",
+      "score": 7.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154579",
+      "published": "2026-12-18T11:17:56.733000+00:00"
+    },
+    {
+      "id": "56b0116c958dbcf2",
+      "kind": "cve",
+      "cve": "CVE-2026-142101",
+      "title": "CVE-2026-142101",
+      "summary": "Incorrect Permission Assignment for Critical Resource vulnerability in Kriptek Kripto ve Bilişim Teknolojileri Sanayi ve Ticaret A.Ş. Vatos DLP Management Agent allows Replace Binaries. This issue affects Vatos DLP Management Agent: from v1…",
+      "severity": "HIGH",
+      "score": 7.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142101",
+      "published": "2026-12-18T11:17:50.207000+00:00"
+    },
+    {
+      "id": "e1dc9bae8138cb85",
+      "kind": "research",
+      "cve": null,
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests pas…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "published": "2026-12-18T11:13:35+00:00"
+    },
+    {
+      "id": "42c68319bf437b62",
+      "kind": "cve",
+      "cve": "CVE-2026-154903",
+      "title": "CVE-2026-154903",
+      "summary": "A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecycle Manager (OLM) v0 on clusters with role aggregation enabled, a user holding namespace-scoped edit or admin permissions…",
+      "severity": "CRITICAL",
+      "score": 9.9,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154903",
+      "published": "2026-12-18T10:17:58.683000+00:00"
+    },
+    {
+      "id": "e0e95815a6e4e6a1",
+      "kind": "cve",
+      "cve": "CVE-2026-155276",
+      "title": "CVE-2026-155276",
+      "summary": "A flaw has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. This impacts the function check_login of the file login.php. Executing a manipulation of the argument firstn…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155276",
+      "published": "2026-12-18T09:18:23.920000+00:00"
+    },
+    {
+      "id": "cef60dc2e777fb41",
+      "kind": "cve",
+      "cve": "CVE-2026-155274",
+      "title": "CVE-2026-155274",
+      "summary": "A security vulnerability has been detected in vadimdemedes video-thumb up to 0.0.3. The impacted element is the function extract of the file lib/video-thumb.js. Such manipulation of the argument path/destPath/time/size leads to os command i…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155274",
+      "published": "2026-12-18T09:18:23.360000+00:00"
+    },
+    {
+      "id": "73d77e45cf9bd7fb",
+      "kind": "research",
+      "cve": null,
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, ci…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "published": "2026-12-18T08:56:08+00:00"
+    },
+    {
+      "id": "c780db2bb5cfbd42",
+      "kind": "cve",
+      "cve": "CVE-2026-155272",
+      "title": "CVE-2026-155272",
+      "summary": "A security flaw has been discovered in fox1t qs-to-mongo up to 4.0.1. Impacted is the function convertToMongoOperators of the file src/convert/mongo-operators.ts of the component Query Criteria Conversion. The manipulation results in improp…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155272",
+      "published": "2026-12-18T08:17:49.837000+00:00"
+    },
+    {
+      "id": "0bfd3f93448c3a09",
+      "kind": "cve",
+      "cve": "CVE-2026-155219",
+      "title": "CVE-2026-155219",
+      "summary": "A flaw has been found in Linksys LN1400, MBE7000 and MX6200 1.0.14. Affected is the function stopBlinkingNodeLed of the file setup.lua of the component JNAP StopBlinkingNodeLed. This manipulation of the argument delayTimer causes os command…",
+      "severity": "CRITICAL",
+      "score": 9.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155219",
+      "published": "2026-12-18T08:17:49.233000+00:00"
+    },
+    {
+      "id": "1b87d212aa4879cf",
+      "kind": "cve",
+      "cve": "CVE-2026-155218",
+      "title": "CVE-2026-155218",
+      "summary": "A vulnerability was detected in Tenda HG9 and HG10 56.1.1.11. This impacts the function formImportOMCIShell of the component Boa. The manipulation of the argument File results in os command injection. The attack may be performed from remote…",
+      "severity": "CRITICAL",
+      "score": 9.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155218",
+      "published": "2026-12-18T08:17:48.943000+00:00"
+    },
+    {
+      "id": "efcc599fc0db7791",
+      "kind": "cve",
+      "cve": "CVE-2026-155217",
+      "title": "CVE-2026-155217",
+      "summary": "A security vulnerability has been detected in Tenda HG9 and HG10 3.3.0-250113. This affects the function generic_ate of the file /bin/ate of the component ATE Factory Service. The manipulation leads to os command injection. The attack is po…",
+      "severity": "CRITICAL",
+      "score": 10.0,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155217",
+      "published": "2026-12-18T07:17:49.213000+00:00"
+    },
+    {
+      "id": "d23d419aaf9c6c90",
+      "kind": "cve",
+      "cve": "CVE-2026-151236",
+      "title": "CVE-2026-151236",
+      "summary": "A **numeric truncation error** has been found in the _talloc_realloc_array function in talloc.c of the array allocator in the **libtalloc** library package. The element count is stored in a 32-bit value before the library checks it against…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151236",
+      "published": "2026-12-18T06:17:48.163000+00:00"
+    },
+    {
+      "id": "1cd8a463c6b19422",
+      "kind": "research",
+      "cve": null,
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "published": "2026-12-18T06:04:58+00:00"
+    },
+    {
+      "id": "2621a255233d0a9a",
+      "kind": "research",
+      "cve": null,
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "published": "2026-12-18T06:00:54+00:00"
+    },
     {
       "id": "e20f692d93d667d9",
       "kind": "research",
@@ -40,8 +737,8 @@
       "id": "559a1aa04ff3deee",
       "kind": "research",
       "cve": null,
-      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the sys…",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code…",
       "severity": "",
       "score": null,
       "source": "The Hacker News",
@@ -1142,6 +1839,23 @@
       "published": "2026-12-17T15:25:44.673000+00:00"
     },
     {
+      "id": "2878102b0cdef40f",
+      "kind": "cve",
+      "cve": "CVE-2026-152219",
+      "title": "CVE-2026-152219",
+      "summary": "Source review identified potential credential and metrics disclosure in Cost Management Metrics Operator. Tenant-controlled path fields are concatenated with an allowed API base without ensuring the resulting destination remains trusted. A…",
+      "severity": "HIGH",
+      "score": 7.7,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152219",
+      "published": "2026-12-17T15:24:46.110000+00:00"
+    },
+    {
       "id": "ef7421f31c904a27",
       "kind": "cve",
       "cve": "CVE-2026-151956",
@@ -1980,8 +2694,8 @@
       "cve": "CVE-2026-154329",
       "title": "CVE-2026-154329",
       "summary": "A privilege escalation flaw was found in the Red Hat OpenShift Logging Operator (Cluster Logging Operator). When a ClusterLogForwarder custom resource that declares only receiver-type inputs is created in a tenant namespace, the operator re…",
-      "severity": "HIGH",
-      "score": 8.5,
+      "severity": "CRITICAL",
+      "score": 9.9,
       "source": "NVD",
       "tags": [
         "NVD"
@@ -3537,720 +4251,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127495",
       "published": "2026-12-15T22:19:23.247000+00:00"
-    },
-    {
-      "id": "34893907a149287b",
-      "kind": "cve",
-      "cve": "CVE-2026-127492",
-      "title": "CVE-2026-127492",
-      "summary": "Vulnerability in the Oracle Business Intelligence Enterprise Edition product of Oracle Analytics (component: BI Platform Security). Supported versions that are affected are 8.2.0.0.0, 12.2.1.4.0 and 26.01.0.0.0. Difficult to exploit vulnera…",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127492",
-      "published": "2026-12-15T22:19:22.923000+00:00"
-    },
-    {
-      "id": "ad9db22f6e7b9a13",
-      "kind": "cve",
-      "cve": "CVE-2026-127484",
-      "title": "CVE-2026-127484",
-      "summary": "Vulnerability in the Enterprise Manager for Fusion Middleware product of Oracle Enterprise Manager (component: Weblogic Discovery). Supported versions that are affected are 13.5 and 24.1. Easily exploitable vulnerability allows low privileg…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127484",
-      "published": "2026-12-15T22:19:21.563000+00:00"
-    },
-    {
-      "id": "8964b3666559df7f",
-      "kind": "cve",
-      "cve": "CVE-2026-127471",
-      "title": "CVE-2026-127471",
-      "summary": "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: Apache Tomcat Plug-in). The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low pr…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127471",
-      "published": "2026-12-15T22:19:19.570000+00:00"
-    },
-    {
-      "id": "79b65ac94dd3950e",
-      "kind": "cve",
-      "cve": "CVE-2026-127470",
-      "title": "CVE-2026-127470",
-      "summary": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged at…",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470",
-      "published": "2026-12-15T22:19:19.413000+00:00"
-    },
-    {
-      "id": "dd8d1bf45cbde07e",
-      "kind": "cve",
-      "cve": "CVE-2026-127462",
-      "title": "CVE-2026-127462",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Difficult to exploit vulnerability allows unauthenticated a…",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127462",
-      "published": "2026-12-15T22:19:18.640000+00:00"
-    },
-    {
-      "id": "11939d876cb08d59",
-      "kind": "cve",
-      "cve": "CVE-2026-127461",
-      "title": "CVE-2026-127461",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows high privileged att…",
-      "severity": "HIGH",
-      "score": 7.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127461",
-      "published": "2026-12-15T22:19:18.483000+00:00"
-    },
-    {
-      "id": "46a5c33c0c5e6366",
-      "kind": "cve",
-      "cve": "CVE-2026-127460",
-      "title": "CVE-2026-127460",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged atta…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127460",
-      "published": "2026-12-15T22:19:18.333000+00:00"
-    },
-    {
-      "id": "4f57b15bfa0a388a",
-      "kind": "cve",
-      "cve": "CVE-2026-127458",
-      "title": "CVE-2026-127458",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Difficult to exploit vulnerability allows low privileged at…",
-      "severity": "HIGH",
-      "score": 8.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127458",
-      "published": "2026-12-15T22:19:18.023000+00:00"
-    },
-    {
-      "id": "299ede163e5f2154",
-      "kind": "cve",
-      "cve": "CVE-2026-127457",
-      "title": "CVE-2026-127457",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID Replication Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows high privile…",
-      "severity": "CRITICAL",
-      "score": 9.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127457",
-      "published": "2026-12-15T22:19:17.867000+00:00"
-    },
-    {
-      "id": "a83c06b8c54933b2",
-      "kind": "cve",
-      "cve": "CVE-2026-127455",
-      "title": "CVE-2026-127455",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged atta…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127455",
-      "published": "2026-12-15T22:19:17.553000+00:00"
-    },
-    {
-      "id": "8e5fa3b3a541235c",
-      "kind": "cve",
-      "cve": "CVE-2026-127450",
-      "title": "CVE-2026-127450",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged atta…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127450",
-      "published": "2026-12-15T22:19:16.710000+00:00"
-    },
-    {
-      "id": "bed7179f2f62ca3c",
-      "kind": "cve",
-      "cve": "CVE-2026-127446",
-      "title": "CVE-2026-127446",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Difficult to exploit vulnerability allows unauthenticated a…",
-      "severity": "HIGH",
-      "score": 8.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127446",
-      "published": "2026-12-15T22:19:16.070000+00:00"
-    },
-    {
-      "id": "275ac9f631f27776",
-      "kind": "cve",
-      "cve": "CVE-2026-127445",
-      "title": "CVE-2026-127445",
-      "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged atta…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127445",
-      "published": "2026-12-15T22:19:15.910000+00:00"
-    },
-    {
-      "id": "af5f45b8d9bcbf48",
-      "kind": "cve",
-      "cve": "CVE-2026-127442",
-      "title": "CVE-2026-127442",
-      "summary": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low p…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127442",
-      "published": "2026-12-15T22:19:15.440000+00:00"
-    },
-    {
-      "id": "ed419f19c9b68034",
-      "kind": "cve",
-      "cve": "CVE-2026-127437",
-      "title": "CVE-2026-127437",
-      "summary": "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Enterprise Scheduling System). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127437",
-      "published": "2026-12-15T22:19:14.613000+00:00"
-    },
-    {
-      "id": "9d723c76066ae9a7",
-      "kind": "cve",
-      "cve": "CVE-2026-127436",
-      "title": "CVE-2026-127436",
-      "summary": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: BPM Composer). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows unauthe…",
-      "severity": "CRITICAL",
-      "score": 9.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127436",
-      "published": "2026-12-15T22:19:14.460000+00:00"
-    },
-    {
-      "id": "0ebc8b3c26329147",
-      "kind": "cve",
-      "cve": "CVE-2026-127434",
-      "title": "CVE-2026-127434",
-      "summary": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low p…",
-      "severity": "CRITICAL",
-      "score": 9.6,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127434",
-      "published": "2026-12-15T22:19:14.147000+00:00"
-    },
-    {
-      "id": "87afa26330027ffa",
-      "kind": "cve",
-      "cve": "CVE-2026-127433",
-      "title": "CVE-2026-127433",
-      "summary": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Difficult to exploit vulnerability allows unauthenticated…",
-      "severity": "HIGH",
-      "score": 7.9,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127433",
-      "published": "2026-12-15T22:19:13.990000+00:00"
-    },
-    {
-      "id": "97c9a6b146687ef4",
-      "kind": "cve",
-      "cve": "CVE-2026-127430",
-      "title": "CVE-2026-127430",
-      "summary": "Vulnerability in the Service Delivery Platform product of Oracle Fusion Middleware (component: Messaging Enabler). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged at…",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127430",
-      "published": "2026-12-15T22:19:13.520000+00:00"
-    },
-    {
-      "id": "4903ed2d280879d4",
-      "kind": "cve",
-      "cve": "CVE-2026-115045",
-      "title": "CVE-2026-115045",
-      "summary": "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: Apache Tomcat Plug-in). The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low pr…",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115045",
-      "published": "2026-12-15T22:19:11.020000+00:00"
-    },
-    {
-      "id": "c6bac70144afa922",
-      "kind": "cve",
-      "cve": "CVE-2026-114936",
-      "title": "CVE-2026-114936",
-      "summary": "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: JBoss EAP Plug-in). The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privil…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114936",
-      "published": "2026-12-15T22:19:10.843000+00:00"
-    },
-    {
-      "id": "c2d4dcfc006b7686",
-      "kind": "cve",
-      "cve": "CVE-2026-114922",
-      "title": "CVE-2026-114922",
-      "summary": "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: WebSphere AS Plug-in). The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low pri…",
-      "severity": "HIGH",
-      "score": 8.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
-      "published": "2026-12-15T22:19:10.660000+00:00"
-    },
-    {
-      "id": "8ebc891a3495f82a",
-      "kind": "cve",
-      "cve": "CVE-2023-54427",
-      "title": "CVE-2023-54427",
-      "summary": "One-api through 0.6.11-preview.7 contains a use of default credentials vulnerability that allows unauthenticated remote attackers to log in as root because CreateRootAccountIfNeed() sets the fixed password 123456. Attackers can authenticate…",
-      "severity": "CRITICAL",
-      "score": 9.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54427",
-      "published": "2026-12-15T22:19:05.963000+00:00"
-    },
-    {
-      "id": "aaa682eab96e3456",
-      "kind": "cve",
-      "cve": "CVE-2026-152869",
-      "title": "CVE-2026-152869",
-      "summary": "Logseq through 2.0.4 contains an OS command injection vulnerability in its CLI on Windows that allows attackers to execute commands by supplying a malicious ./logseq/cli.edn. Attackers can place an oauth-authorize-endpoint or oauth-logout-e…",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152869",
-      "published": "2026-12-15T20:21:24.610000+00:00"
-    },
-    {
-      "id": "e6b1b99289b26468",
-      "kind": "cve",
-      "cve": "CVE-2026-147410",
-      "title": "CVE-2026-147410",
-      "summary": "The kqueue transport in Netty fails to handle a TCP connection that the client resets before the server accepts it. On macOS, `setsockopt` on an already-reset socket fails with `EINVAL`. The `KQueueSocketChannelConfig` constructor enables `…",
-      "severity": "HIGH",
-      "score": 7.5,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147410",
-      "published": "2026-12-15T18:17:56.140000+00:00"
-    },
-    {
-      "id": "9381a719dcc65228",
-      "kind": "research",
-      "cve": null,
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvestin…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "published": "2026-12-15T16:22:43+00:00"
-    },
-    {
-      "id": "fcd0d45a969f9a0a",
-      "kind": "cve",
-      "cve": "CVE-2026-152644",
-      "title": "CVE-2026-152644",
-      "summary": "Contao 4.0.0 before 5.3.56, 5.4.0 before 5.7.19, and 6.0.0 before 6.0.9 contains an incorrect authorization vulnerability in the contao/core-bundle file source editor that allows back end users to access files outside their file mounts. Res…",
-      "severity": "HIGH",
-      "score": 7.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152644",
-      "published": "2026-12-15T16:19:06.543000+00:00"
-    },
-    {
-      "id": "a020ad46c0c43956",
-      "kind": "cve",
-      "cve": "CVE-2026-152638",
-      "title": "CVE-2026-152638",
-      "summary": "EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their download directory. Attackers can reply with crafted filenames passed unsanitized to…",
-      "severity": "CRITICAL",
-      "score": 9.1,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152638",
-      "published": "2026-12-15T16:19:01.807000+00:00"
-    },
-    {
-      "id": "be95ee72e095debe",
-      "kind": "cve",
-      "cve": "CVE-2026-152636",
-      "title": "CVE-2026-152636",
-      "summary": "Schmitech ORBIT through 2.23.2 contains a privilege escalation vulnerability that allows authenticated non-admin operator users to execute commands on the server host. Operators can register a stdio MCP server via POST /admin/mcp/servers wi…",
-      "severity": "HIGH",
-      "score": 7.2,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152636",
-      "published": "2026-12-15T16:19:01.407000+00:00"
-    },
-    {
-      "id": "5e8e893cf0660d3e",
-      "kind": "cve",
-      "cve": "CVE-2026-152635",
-      "title": "CVE-2026-152635",
-      "summary": "Schmitech ORBIT before 2.23.2 contains a missing authentication vulnerability in the /ws/voice/{adapter_name} WebSocket endpoint that allows unauthenticated attackers to open voice sessions without an API key. Attackers can omit the api_key…",
-      "severity": "HIGH",
-      "score": 7.3,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152635",
-      "published": "2026-12-15T16:19:01.200000+00:00"
-    },
-    {
-      "id": "b86d46b010a09abe",
-      "kind": "cve",
-      "cve": "CVE-2026-152164",
-      "title": "CVE-2026-152164",
-      "summary": "A security flaw has been discovered in D-Link AQUILA PRO AI M60 1.20.B02/1.87.01. Impacted is an unknown function of the file /usr/bin/httpd of the component flupl Module Upload Handler. The manipulation of the argument filename results in…",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152164",
-      "published": "2026-12-15T16:18:57.700000+00:00"
-    },
-    {
-      "id": "24bc46bd4172e700",
-      "kind": "cve",
-      "cve": "CVE-2026-152163",
-      "title": "CVE-2026-152163",
-      "summary": "A vulnerability was identified in D-Link DIR-629 1.03.B01. This issue affects the function ssdpcgi_main of the file /htdocs/cgibin of the component UPnP SSDP Service. The manipulation of the argument ST leads to os command injection. Remote…",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152163",
-      "published": "2026-12-15T16:18:57.443000+00:00"
-    },
-    {
-      "id": "5276f906dc4f2ced",
-      "kind": "research",
-      "cve": null,
-      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-      "published": "2026-12-15T16:10:25+00:00"
-    },
-    {
-      "id": "5a42ebcbfe9ae758",
-      "kind": "cve",
-      "cve": "CVE-2026-152160",
-      "title": "CVE-2026-152160",
-      "summary": "A vulnerability has been found in Netis NC63 3.0.0.3327. Affected by this issue is some unknown functionality of the component Wake-on-LAN/WPS-PIN. Such manipulation of the argument wakeup_mac/pin_host leads to os command injection. The att…",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152160",
-      "published": "2026-12-15T15:18:17.557000+00:00"
-    },
-    {
-      "id": "16cdedc1bf5df620",
-      "kind": "research",
-      "cve": null,
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new f…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-      "published": "2026-12-15T14:27:17+00:00"
-    },
-    {
-      "id": "690619d9124cdb40",
-      "kind": "research",
-      "cve": null,
-      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited. &#xd;",
-      "severity": "",
-      "score": null,
-      "source": "SANS ISC",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://isc.sans.edu/diary/rss/33626",
-      "published": "2026-12-15T13:33:19+00:00"
-    },
-    {
-      "id": "d1fe99877d8e0d23",
-      "kind": "research",
-      "cve": null,
-      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what ha…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-      "published": "2026-12-15T12:40:00+00:00"
-    },
-    {
-      "id": "62d3a9ee5217b02e",
-      "kind": "research",
-      "cve": "CVE-2026-141110",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which all…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "published": "2026-12-15T12:35:00+00:00"
-    },
-    {
-      "id": "6689c987481147d5",
-      "kind": "cve",
-      "cve": "CVE-2026-151718",
-      "title": "CVE-2026-151718",
-      "summary": "A flaw was found in Evince. The DVI backend’s TFM/OFM, GF, VF, and PK font parsers mishandle attacker-controlled lengths from font files, causing out-of-bounds writes. Opening a crafted DVI document that resolves such a font can crash the a…",
-      "severity": "HIGH",
-      "score": 7.8,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151718",
-      "published": "2026-12-15T12:20:20.770000+00:00"
-    },
-    {
-      "id": "1a8045e01bde12ae",
-      "kind": "cve",
-      "cve": "CVE-2026-151623",
-      "title": "CVE-2026-151623",
-      "summary": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of th…",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
-      "published": "2026-12-15T12:20:19.733000+00:00"
-    },
-    {
-      "id": "62a49de440a9f865",
-      "kind": "research",
-      "cve": null,
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "published": "2026-12-15T11:00:00+00:00"
-    },
-    {
-      "id": "81676e6c1a101382",
-      "kind": "cve",
-      "cve": "CVE-2026-151621",
-      "title": "CVE-2026-151621",
-      "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exp…",
-      "severity": "CRITICAL",
-      "score": 10.0,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
-      "published": "2026-12-15T10:20:06.320000+00:00"
     }
   ]
 }
