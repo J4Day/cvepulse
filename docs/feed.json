@@ -1,7 +1,262 @@
 {
-  "generated": "2026-12-25T08:43:42.868187+00:00",
+  "generated": "2026-12-25T16:07:37.417245+00:00",
   "count": 250,
   "items": [
+    {
+      "id": "de8d80bb1639b53d",
+      "kind": "cve",
+      "cve": "CVE-2026-159702",
+      "title": "CVE-2026-159702",
+      "summary": "TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 contain a mass assignment privilege escalation vulnerability in the staff account form. Any authenticated staff member can post super_user=1 at the request top level to…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159702",
+      "published": "2026-12-25T11:18:03.847000+00:00"
+    },
+    {
+      "id": "dcb9b9d9f30255fd",
+      "kind": "cve",
+      "cve": "CVE-2026-159701",
+      "title": "CVE-2026-159701",
+      "summary": "TastyIgniter ti-ext-api 4.0.0 before 4.6.6 contains a missing authorization vulnerability in AbstractRepository::setModelAttributes() that allows authenticated staff to modify related records via nested relation writes. Attackers with only…",
+      "severity": "HIGH",
+      "score": 8.1,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159701",
+      "published": "2026-12-25T11:18:03.670000+00:00"
+    },
+    {
+      "id": "a5445d5d94725379",
+      "kind": "cve",
+      "cve": "CVE-2026-159700",
+      "title": "CVE-2026-159700",
+      "summary": "TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget that renders unescaped cell values as HTML. Authenticated customers can set their name to a script payload that executes whe…",
+      "severity": "HIGH",
+      "score": 8.7,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159700",
+      "published": "2026-12-25T11:18:03.483000+00:00"
+    },
+    {
+      "id": "b169fe8e83ae4845",
+      "kind": "cve",
+      "cve": "CVE-2026-159698",
+      "title": "CVE-2026-159698",
+      "summary": "TastyIgniter ti-theme-orange 4.1.5 before 4.6.2 contains an improper workflow enforcement vulnerability in Checkout::onChoosePayment() that lets unauthenticated guests desynchronize order totals from saved items. Attackers can save a large…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159698",
+      "published": "2026-12-25T11:18:03.067000+00:00"
+    },
+    {
+      "id": "99712c96cfc49a09",
+      "kind": "cve",
+      "cve": "CVE-2026-159697",
+      "title": "CVE-2026-159697",
+      "summary": "NocoBase @nocobase/plugin-file-manager before 2.2.65 contains an incorrect authorization vulnerability in the attachments:create action that allows authenticated users to modify storage configuration via nested storage associations. Attacke…",
+      "severity": "HIGH",
+      "score": 8.8,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159697",
+      "published": "2026-12-25T11:18:02.863000+00:00"
+    },
+    {
+      "id": "018ca180b99dff5b",
+      "kind": "cve",
+      "cve": "CVE-2026-159661",
+      "title": "CVE-2026-159661",
+      "summary": "A vulnerability was detected in COROS APEX 2 Pro up to 3.1808.0. This vulnerability affects unknown code of the component Bluetooth Command Processing. Performing a manipulation results in stack-based buffer overflow. The attack can be init…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159661",
+      "published": "2026-12-25T11:18:02.320000+00:00"
+    },
+    {
+      "id": "c6aca8e5e61492d1",
+      "kind": "cve",
+      "cve": "CVE-2026-159660",
+      "title": "CVE-2026-159660",
+      "summary": "A security vulnerability has been detected in COROS APEX 2 Pro up to 3.1808.0. This affects an unknown part of the component Bluetooth Low Energy File-Transfer Protocol Handler. Such manipulation leads to out-of-bounds write. It is possible…",
+      "severity": "HIGH",
+      "score": 7.3,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159660",
+      "published": "2026-12-25T11:18:02.060000+00:00"
+    },
+    {
+      "id": "0d8d2b0abb3d0453",
+      "kind": "cve",
+      "cve": "CVE-2023-54429",
+      "title": "CVE-2023-54429",
+      "summary": "http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/common.js that copies the Trailer header into non-chunked outgoing requests. Remote unauthenticated attackers can send one HT…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-54429",
+      "published": "2026-12-25T11:18:00.973000+00:00"
+    },
+    {
+      "id": "889fc8095c295e35",
+      "kind": "cve",
+      "cve": "CVE-2022-51037",
+      "title": "CVE-2022-51037",
+      "summary": "node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in the fetch() redirect response listener in src/index.js. Attackers controlling a server or redirect target can send a redire…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-51037",
+      "published": "2026-12-25T11:17:59.223000+00:00"
+    },
+    {
+      "id": "928900899acf5b1e",
+      "kind": "cve",
+      "cve": "CVE-2026-159657",
+      "title": "CVE-2026-159657",
+      "summary": "A vulnerability was identified in OpenAirInterface oai-cn5g-smf up to 2.2.2. Affected is an unknown function of the file src/api-server/smf-http2-server.cpp of the component Nsmf_EventExposure Subscriptions API. The manipulation of the argu…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159657",
+      "published": "2026-12-25T10:18:03.357000+00:00"
+    },
+    {
+      "id": "cde9df20e81ea5dd",
+      "kind": "research",
+      "cve": null,
+      "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+      "summary": "Wireshark has a new, nifty feature: distribution statistics. &#xd;",
+      "severity": "",
+      "score": null,
+      "source": "SANS ISC",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://isc.sans.edu/diary/rss/33654",
+      "published": "2026-12-25T10:15:10+00:00"
+    },
+    {
+      "id": "ae09608f5ff70189",
+      "kind": "research",
+      "cve": null,
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the co…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "published": "2026-12-25T10:01:01+00:00"
+    },
+    {
+      "id": "ce4c898f7b329954",
+      "kind": "cve",
+      "cve": "CVE-2026-159545",
+      "title": "CVE-2026-159545",
+      "summary": "A security flaw has been discovered in D-Link DIR-X3000Z 1.0.3.250716. This vulnerability affects the function urldecode of the file /cgi-bin/backup of the component BusyBox. Performing a manipulation results in inefficient algorithmic comp…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159545",
+      "published": "2026-12-25T09:18:01.247000+00:00"
+    },
+    {
+      "id": "7852aca37afa277b",
+      "kind": "cve",
+      "cve": "CVE-2026-159543",
+      "title": "CVE-2026-159543",
+      "summary": "A vulnerability was determined in D-Link DIR-1260 4.0.1. Affected by this issue is some unknown functionality of the component anweb. This manipulation causes uncontrolled recursion. The attack may be initiated remotely. The exploit has bee…",
+      "severity": "HIGH",
+      "score": 7.5,
+      "source": "NVD",
+      "tags": [
+        "NVD"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159543",
+      "published": "2026-12-25T09:18:00.707000+00:00"
+    },
+    {
+      "id": "97f72a19083b70a4",
+      "kind": "research",
+      "cve": null,
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researc…",
+      "severity": "",
+      "score": null,
+      "source": "The Hacker News",
+      "tags": [
+        "NEWS"
+      ],
+      "vendor": "",
+      "product": "",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "published": "2026-12-25T09:15:38+00:00"
+    },
     {
       "id": "54d213fe9e989b66",
       "kind": "cve",
@@ -664,23 +919,6 @@
       "product": "",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159566",
       "published": "2026-12-24T21:18:06.407000+00:00"
-    },
-    {
-      "id": "3af163efbe083ada",
-      "kind": "cve",
-      "cve": "CVE-2026-159564",
-      "title": "CVE-2026-159564",
-      "summary": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Att…",
-      "severity": "CRITICAL",
-      "score": 9.9,
-      "source": "NVD",
-      "tags": [
-        "NVD"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159564",
-      "published": "2026-12-24T21:18:05.987000+00:00"
     },
     {
       "id": "2c317436f3a061f1",
@@ -3998,40 +4236,6 @@
       "published": "2026-12-21T15:10:41+00:00"
     },
     {
-      "id": "e28c0645ad000947",
-      "kind": "research",
-      "cve": null,
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "published": "2026-12-21T12:29:54+00:00"
-    },
-    {
-      "id": "448dec40e6428622",
-      "kind": "research",
-      "cve": null,
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API…",
-      "severity": "",
-      "score": null,
-      "source": "The Hacker News",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "published": "2026-12-21T12:21:36+00:00"
-    },
-    {
       "id": "637136b0e6fef507",
       "kind": "research",
       "cve": null,
@@ -4047,210 +4251,6 @@
       "product": "",
       "url": "https://isc.sans.edu/diary/rss/33644",
       "published": "2026-12-21T12:07:47+00:00"
-    },
-    {
-      "id": "f30dcf5586e9a9b3",
-      "kind": "research",
-      "cve": null,
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "severity": "",
-      "score": null,
-      "source": "SANS ISC",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "published": "2026-12-21T02:05:17+00:00"
-    },
-    {
-      "id": "a8640d952ec0055e",
-      "kind": "research",
-      "cve": null,
-      "title": "Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit",
-      "summary": "",
-      "severity": "",
-      "score": null,
-      "source": "Rapid7",
-      "tags": [
-        "RESEARCH"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin",
-      "published": "2026-12-18T14:00:00+00:00"
-    },
-    {
-      "id": "088f77620a6084c5",
-      "kind": "research",
-      "cve": "CVE-2026-98432",
-      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-      "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing…",
-      "severity": "",
-      "score": null,
-      "source": "Project Zero",
-      "tags": [
-        "RESEARCH"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-      "published": "2026-12-18T08:00:00+00:00"
-    },
-    {
-      "id": "acf205766f61cb3f",
-      "kind": "research",
-      "cve": null,
-      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.",
-      "severity": "",
-      "score": null,
-      "source": "SANS ISC",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://isc.sans.edu/diary/rss/33640",
-      "published": "2026-12-18T03:05:10+00:00"
-    },
-    {
-      "id": "231abe09ebeb70a0",
-      "kind": "research",
-      "cve": null,
-      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat…",
-      "severity": "",
-      "score": null,
-      "source": "SANS ISC",
-      "tags": [
-        "NEWS"
-      ],
-      "vendor": "",
-      "product": "",
-      "url": "https://isc.sans.edu/diary/rss/33636",
-      "published": "2026-12-18T01:04:20+00:00"
-    },
-    {
-      "id": "aa00238765e22e5c",
-      "kind": "cve",
-      "cve": "CVE-2026-152070",
-      "title": "Acronis Backup Improper Authorization Vulnerability",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "468f37af9353bf36",
-      "kind": "cve",
-      "cve": "CVE-2026-152079",
-      "title": "Acronis Backup OS Command Injection Vulnerability",
-      "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "77cdec5748d384a5",
-      "kind": "cve",
-      "cve": "CVE-2026-146888",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "2bcb1ab9086081aa",
-      "kind": "cve",
-      "cve": "CVE-2026-146879",
-      "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-      "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due…",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "a02da9a05686292b",
-      "kind": "cve",
-      "cve": "CVE-2026-146868",
-      "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to…",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "3dfe3d15fcda4da2",
-      "kind": "cve",
-      "cve": "CVE-2026-146859",
-      "title": "Mitel MiCollab OS Command Injection Vulnerability",
-      "summary": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the…",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "id": "b3d61605b07d3834",
-      "kind": "cve",
-      "cve": "CVE-2026-146857",
-      "title": "Mitel MiCollab SQL Injection Vulnerability",
-      "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insuffi…",
-      "severity": "CRITICAL",
-      "score": null,
-      "source": "CISA KEV",
-      "tags": [
-        "KEV"
-      ],
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-      "published": "2026-12-18T00:00:00+00:00"
     }
   ]
 }
